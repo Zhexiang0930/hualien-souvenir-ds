@@ -108,7 +108,7 @@ const DS = (function () {
     'hanoiSteps', 'mazeStackSteps', 'mazeBFS', 'assignIds', 'preorder', 'inorder', 'postorder', 'levelorder', 'height', 'countNodes', 'countLeaves',
     'isFull', 'isPerfect', 'isComplete', 'minMaxLeaf', 'sumUp', 'buildInPre', 'buildInPost', 'buildInLevel', 'infixToPostfixSteps', 'postfixToTree',
     'leftistMerge', 'leftistInsert', 'leftistDeleteMin', 'lsNode', 'winnerTreeSteps', 'loserTreeSteps', 'knapsack01', 'knapsackGreedy',
-    'adjacency', 'dfsSteps', 'bfsSteps', 'dijkstraSteps', 'dijkstraHeap', 'pathTo', 'kruskalSteps', 'primSteps', 'sollinSteps', 'benchmark', 'randomGraph'];
+    'adjacency', 'dfsSteps', 'bfsSteps', 'dijkstraSteps', 'dijkstraHeap', 'pathTo', 'kruskalSteps', 'primSteps', 'sollinSteps', 'benchmark', 'randomGraph', 'selfTest'];
   const DS = {};
   names.forEach(n => { DS[n] = (...args) => API.call(n, args); });
   /* 這些是 Python 類別，用 new DS.Stack(4) 建立 */

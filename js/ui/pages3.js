@@ -233,8 +233,8 @@ UI.register({
       const path = h.dist[t] === Infinity ? [] : DS.pathTo(h.prev, t);
       this.player.load([{ dist: h.dist, path: path, cur: t, msg: path.length ? 'Heap 版最短路徑：' + path.join(' → ') + '，共 ' + h.dist[t] + ' 公里' : '無法到達（道路中斷）' }], st => this.drawGraph(st), false);
       let e = 0; E.forEach(x => { if (!x.closed) e++; });
-      UI.clear(side).appendChild(UI.h('div', {}, [UI.h('div', { class: 'result' }, ['陣列版每回合掃描全部頂點：約 n² = ', UI.h('b', {}, n * n), ' 次', UI.h('br'),
-        'Heap 版用 Min Heap 取最近頂點：', UI.h('b', {}, h.ops), ' 次', UI.h('br'), '兩者距離' + (a.dist.join() === h.dist.join() ? '完全相同 ✔' : '不同 ✘')]),
+      UI.clear(side).appendChild(UI.h('div', {}, [UI.h('div', { class: 'result' }, ['陣列版每回合掃描全部頂點（實際計數）：', UI.h('b', {}, a.ops), ' 次', UI.h('br'),
+        'Heap 版用 Min Heap 取最近頂點（實際計數）：', UI.h('b', {}, h.ops), ' 次', UI.h('br'), '兩者距離' + (a.dist.join() === h.dist.join() ? '完全相同 ✔' : '不同 ✘')]),
         UI.h('p', { class: 'note' }, '本路網只有 ' + n + ' 個頂點、' + e + ' 條邊，兩者差不多；頂點變多、邊相對少（稀疏）時 Heap 版 O((n+e) log e) 會快很多，見「時間複雜度實測」。')]));
       return;
     }
@@ -300,7 +300,10 @@ UI.register({
     this.kpiBox = UI.h('div', { class: 'kpis' });
     root.appendChild(UI.h('div', { class: 'card' }, [UI.h('div', { class: 'ctrl' }, [UI.field('貨車載重上限 (kg)', this.cap), UI.btn('▶ 開始一鍵自動化', () => this.run(false)),
       UI.btn('逐階段執行（按一次跑一步）', () => this.run(true), 'ghost'),
+      UI.btn('⚡ 餘震事件', () => this.aftershock(), 'danger'), UI.btn('↩ 復原震前狀態', () => this.undoQuake(), 'ghost'),
       UI.h('span', { class: 'note' }, '你在其他分頁修改的資料（新增商品、改訂單、封閉道路、改倉庫地圖等）都會反映在這裡。')]), this.flow, this.kpiBox]));
+    this.quakeBox = UI.h('div');
+    root.appendChild(this.quakeBox);
     root.appendChild(this.log);
     this.drawFlow(-1);
     this.log.innerHTML = '<span class="h">按「開始一鍵自動化」執行。</span>';
@@ -314,6 +317,56 @@ UI.register({
   },
   run(stepMode) {
     if (stepMode && this.pending && this.pending.idx < this.pending.L.length) return this.stepStage();
+    const R0 = this.compute();
+    this.pending = { L: R0.stages, idx: 0, kpi: R0.kpi };
+    this.log.innerHTML = ''; UI.clear(this.kpiBox); this.drawFlow(-1);
+    clearInterval(this.timer);
+    if (stepMode) { this.stepStage(); return; }
+    this.timer = setInterval(() => { if (!this.stepStage()) clearInterval(this.timer); }, 900);
+  },
+  /* ⚡ 餘震事件：隨機封閉道路、倉庫多出倒塌貨架，再用同一套演算法重算，比較震前震後 */
+  aftershock() {
+    clearInterval(this.timer);
+    if (!this.beforeQuake) this.beforeQuake = DS.clone({ roads: Store.roads, maze: Store.maze });
+    const before = this.compute().kpi, Z = Store.zones, events = [];
+    const open = Store.roads.map((r, i) => i).filter(i => !Store.roads[i].closed);
+    for (let k = 0; k < 2 && open.length > 3; k++) {                       // 封閉 2 條道路
+      const i = open.splice(Math.floor(Math.random() * open.length), 1)[0], r = Store.roads[i];
+      r.closed = true; events.push('道路中斷：' + Z[r.u].short + '－' + Z[r.v].short + '（' + r.w + ' km）');
+    }
+    const m = Store.maze, H = m.length, W = m[0].length, end = [H - 1, W - 1];
+    let added = 0;
+    for (let tries = 0; tries < 200 && added < 4; tries++) {                // 倒下 4 個貨架，但保留一條能走的路
+      const r = Math.floor(Math.random() * H), c = Math.floor(Math.random() * W);
+      if (m[r][c] || (r === 0 && c === 0) || (r === end[0] && c === end[1])) continue;
+      m[r][c] = 1;
+      if (!DS.mazeBFS(m, [0, 0], end, 8).path.length) { m[r][c] = 0; continue; }
+      added++; events.push('冷藏倉貨架倒塌：(' + r + ',' + c + ')');
+    }
+    Store.changed('aftershock');
+    const after = this.compute().kpi;
+    const rows = [['配送總里程（到各據點）', before.routeKm + ' km', after.routeKm + ' km', after.routeKm - before.routeKm, ' km'],
+      ['無法到達的據點', before.unreach, after.unreach, after.unreach - before.unreach, ''],
+      ['揀貨路徑（BFS）', before.nav, after.nav, parseInt(after.nav) - parseInt(before.nav), ' 步'],
+      ['最少修路長度（MST）', before.repair + ' km', after.repair + ' km', after.repair - before.repair, ' km'],
+      ['貨車裝載價值', UI.money(before.value), UI.money(after.value), 0, '']];
+    const diff = (d, u) => isNaN(d) ? '—' : d === 0 ? '不變' : (d > 0 ? '+' : '') + d + u;
+    UI.clear(this.quakeBox).appendChild(UI.h('div', { class: 'card quake' }, [UI.h('h3', {}, '⚡ 餘震影響分析'),
+      UI.h('div', { class: 'row' }, [
+        UI.h('ul', { class: 'quake-list' }, events.map(e => UI.h('li', {}, e))),
+        UI.h('table', { class: 't' }, [UI.h('tr', {}, ['項目', '震前', '震後', '變化'].map(x => UI.h('th', {}, x)))]
+          .concat(rows.map(r => UI.h('tr', {}, [UI.h('td', { style: 'text-align:left' }, r[0]), UI.h('td', {}, r[1]), UI.h('td', {}, r[2]),
+            UI.h('td', { class: r[3] > 0 ? 'bad' : '' }, diff(r[3], r[4]))]))))]),
+      UI.h('p', { class: 'note' }, '同一套資料結構與演算法自動重算：Dijkstra 改走其他道路、BFS 重新規劃揀貨路線、MST 重新挑選要修的路。可以連按多次模擬更大的災情，或按「復原震前狀態」。')]));
+    UI.toast('餘震發生！已重新計算整條產銷流程', 'bad');
+    this.run(false);
+  },
+  undoQuake() {
+    if (!this.beforeQuake) return UI.toast('目前沒有餘震紀錄');
+    Store.roads = this.beforeQuake.roads; Store.maze = this.beforeQuake.maze; this.beforeQuake = null;
+    Store.changed('aftershock'); UI.clear(this.quakeBox); UI.toast('已復原震前狀態', 'ok'); this.run(false);
+  },
+  compute() {
     const L = [], Z = Store.zones, n = Z.length, kpi = {};
     const sec = (t, page) => L.push({ h: t, page: page }), line = s => L.push({ t: s });
     // ① 訂單稀疏矩陣
@@ -377,6 +430,8 @@ UI.register({
     const dj = DS.dijkstraHeap(n, Store.roads, 0);
     sec('⑧ 配送路線：Dijkstra 最短路徑（Heap 優化版，從物流中心出發）', 'graph');
     Object.keys(loadedZones).forEach(z => { z = +z; line('  到 ' + Store.zoneName(z) + '：' + (dj.dist[z] === Infinity ? '道路中斷無法到達' : DS.pathTo(dj.prev, z).map(v => Z[v].short).join('→') + '，' + dj.dist[z] + ' 公里')); });
+    let routeKm = 0, unreach = 0; dj.dist.forEach(d => { if (d === Infinity) unreach++; else routeKm += d; });
+    kpi.routeKm = routeKm; kpi.unreach = unreach;
     const bfs = DS.bfsSteps(n, Store.roads, 0);
     line('BFS 巡查可到達的據點：' + bfs.order.length + ' / ' + n + ' 個');
     // ⑨ MST
@@ -390,11 +445,7 @@ UI.register({
 
     // 依階段分組，可自動播放或逐階段執行
     const stages = []; L.forEach(x => { if (x.h) stages.push([x]); else stages[stages.length - 1].push(x); });
-    this.pending = { L: stages, idx: 0, kpi: kpi };
-    this.log.innerHTML = ''; UI.clear(this.kpiBox); this.drawFlow(-1);
-    clearInterval(this.timer);
-    if (stepMode) { this.stepStage(); return; }
-    this.timer = setInterval(() => { if (!this.stepStage()) clearInterval(this.timer); }, 900);
+    return { stages: stages, kpi: kpi };
   },
   stepStage() {
     const P = this.pending; if (!P) return false;

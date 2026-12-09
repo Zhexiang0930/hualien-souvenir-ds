@@ -80,9 +80,9 @@ const UI = {
         .concat((p.complexity || []).map(c => UI.h('span', { class: 'tag cx' }, c))))
     ]);
   },
-  icons: { overview: '🏠', products: '🎁', sparse: '🧾', stack: '☕', maze: '🤖', tree: '🌳', bst: '🔍', schedule: '⏰', select: '🏆', transport: '🚚', graph: '🛣️', pipeline: '⚡', perf: '📈' },
+  icons: { overview: '🏠', products: '🎁', sparse: '🧾', stack: '☕', maze: '🤖', tree: '🌳', bst: '🔍', schedule: '⏰', select: '🏆', transport: '🚚', graph: '🛣️', pipeline: '⚡', perf: '📈', check: '✅' },
   groups: [['首頁', ['overview']], ['陣列與矩陣', ['products', 'sparse']], ['堆疊與佇列', ['stack', 'maze']], ['樹狀結構', ['tree', 'bst', 'schedule', 'select']],
-    ['物流與圖論', ['transport', 'graph']], ['整合與分析', ['pipeline', 'perf']]],
+    ['物流與圖論', ['transport', 'graph']], ['整合與分析', ['pipeline', 'perf', 'check']]],
   groupOf(id) { const g = UI.groups.find(g => g[1].indexOf(id) >= 0); return g ? g[0] : ''; },
   togglePresent(on) {
     const b = document.body, v = on === undefined ? !b.classList.contains('present') : on;
@@ -103,7 +103,7 @@ const UI = {
   /* 提示訊息（取代 alert 彈窗，不會打斷 Demo） */
   toast(msg, kind) {
     let box = document.getElementById('toasts');
-    if (!box) { box = UI.h('div', { id: 'toasts' }); document.body.appendChild(box); }
+    if (!box) { box = UI.h('div', { id: 'toasts', role: 'status', 'aria-live': 'polite' }); document.body.appendChild(box); }
     const t = UI.h('div', { class: 'toast ' + (kind || '') }, msg);
     box.appendChild(t);
     setTimeout(() => t.classList.add('out'), 2600);
@@ -236,7 +236,7 @@ UI.start = function () {
   /* 手機版：左上角 ☰ 按鈕開關側邊選單（寬螢幕時用 CSS 隱藏） */
   const hdr = document.querySelector('header');
   if (hdr && !document.getElementById('menu-btn')) {
-    hdr.insertBefore(UI.h('button', { id: 'menu-btn', title: '選單', on: { click: UI.toggleNav } }, '☰'), hdr.firstChild);
+    hdr.insertBefore(UI.h('button', { id: 'menu-btn', title: '選單', 'aria-label': '選單', 'aria-controls': 'nav', on: { click: UI.toggleNav } }, '☰'), hdr.firstChild);
     document.body.appendChild(UI.h('div', { id: 'nav-mask', on: { click: () => document.body.classList.remove('nav-open') } }));
   }
   if (tools) tools.appendChild(UI.h('button', { id: 'present-btn', class: 'hl', on: { click: () => UI.togglePresent() } }, '🖥 簡報模式'));
@@ -266,9 +266,9 @@ UI.toggleNav = function () {
 try { if (localStorage.getItem('souvenirNavMini')) document.body.classList.add('nav-mini'); } catch (e) {}
 UI.show = function (id) {
   const p = UI.pages.find(x => x.id === id) || UI.pages[0];
-  UI.pages.forEach(x => { x.el.classList.remove('active'); x.navBtn.classList.remove('active'); });
+  UI.pages.forEach(x => { x.el.classList.remove('active'); x.navBtn.classList.remove('active'); x.navBtn.removeAttribute('aria-current'); });
   Player.all.forEach(pl => pl.stop());
-  p.el.classList.add('active'); p.navBtn.classList.add('active');
+  p.el.classList.add('active'); p.navBtn.classList.add('active'); p.navBtn.setAttribute('aria-current', 'page');
   if (!p.built) { p.el.appendChild(UI.pageHead(p)); p.build(p.el); p.built = true; p.stale = false; }
   else if (p.stale && p.refresh) { p.refresh(); p.stale = false; }
   UI.current = p.id;
@@ -282,6 +282,7 @@ UI.show = function (id) {
  * 控制目前分頁中「最近使用」的播放器
  * ========================================================= */
 UI.onKey = function (e) {
+  if (e.key === 'Escape' && document.body.classList.contains('nav-open')) return document.body.classList.remove('nav-open');
   if (e.key === 'Escape' && document.body.classList.contains('present')) return UI.togglePresent(false);
   const tag = (e.target.tagName || '').toLowerCase();
   if (tag === 'input' || tag === 'select' || tag === 'textarea' || e.ctrlKey || e.metaKey || e.altKey) return;

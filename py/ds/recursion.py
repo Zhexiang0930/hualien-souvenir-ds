@@ -40,8 +40,16 @@ def _moves(dirs):
     return [MOVES8[0], MOVES8[2], MOVES8[4], MOVES8[6]] if dirs == 4 else MOVES8
 
 
+def _corner_ok(maze, r, c, mv):
+    """不可切角：斜走時，旁邊兩格都要是空地（機器人不能從兩個倒下的貨架夾縫斜穿過去）"""
+    if mv[0] == 0 or mv[1] == 0:
+        return True
+    return maze[r + mv[0]][c] == 0 and maze[r][c + mv[1]] == 0
+
+
 def maze_stack_steps(maze, start, end, dirs=8):
     """7. 老鼠走迷宮（堆疊回溯）  O(m·n)"""
+    nocut = dirs == 'safe'                         # 'safe'：8 方向但不可切角
     moves = _moves(dirs or 8)
     m, n = len(maze), len(maze[0])
     mark = [[0] * n for _ in range(m)]
@@ -62,6 +70,9 @@ def maze_stack_steps(maze, start, end, dirs=8):
         r, c, d = pos['r'], pos['c'], pos['d']
         while d < len(moves) and not found:
             g, h = r + moves[d][0], c + moves[d][1]
+            if 0 <= g < m and 0 <= h < n and nocut and not _corner_ok(maze, r, c, moves[d]):
+                d += 1
+                continue
             if g == end[0] and h == end[1] and maze[g][h] == 0:
                 stack.push({'r': r, 'c': c, 'd': d + 1})
                 stack.push({'r': g, 'c': h, 'd': 0})
@@ -85,6 +96,7 @@ def maze_stack_steps(maze, start, end, dirs=8):
 
 def maze_bfs(maze, start, end, dirs=8):
     """BFS 最短路徑（用環狀佇列），第一次碰到出口就是最短"""
+    nocut = dirs == 'safe'
     moves = _moves(dirs)
     m, n = len(maze), len(maze[0])
     prev = [[None] * n for _ in range(m)]
@@ -100,7 +112,7 @@ def maze_bfs(maze, start, end, dirs=8):
             break
         for mv in moves:
             g, h = p[0] + mv[0], p[1] + mv[1]
-            if 0 <= g < m and 0 <= h < n and maze[g][h] == 0 and not seen[g][h]:
+            if 0 <= g < m and 0 <= h < n and maze[g][h] == 0 and not seen[g][h] and (not nocut or _corner_ok(maze, p[0], p[1], mv)):
                 seen[g][h] = 1
                 prev[g][h] = p
                 q.addq([g, h])

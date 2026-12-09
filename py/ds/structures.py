@@ -86,6 +86,7 @@ class MinHeap:
     def __init__(self):
         self.h = [None]
         self.n = 0
+        self.ops = 0                                           # 實際比較次數（效能分析用）
 
     def size(self):
         return self.n
@@ -101,7 +102,10 @@ class MinHeap:
         self.h[i] = item
         if log is not None:
             log.append({'heap': clone(self.items()), 'hl': [i], 'msg': '把 ' + js(item['name']) + '(' + js(item[key]) + ') 放到陣列尾端 [' + js(i) + ']'})
-        while i > 1 and self.h[i >> 1][key] > item[key]:      # bubble up
+        while i > 1:                                           # bubble up
+            self.ops += 1
+            if self.h[i >> 1][key] <= item[key]:
+                break
             p = i >> 1
             self.h[i] = self.h[p]
             self.h[p] = item
@@ -127,8 +131,11 @@ class MinHeap:
             c = i * 2
             if c > self.n:
                 break
-            if c + 1 <= self.n and self.h[c + 1][key] < self.h[c][key]:
-                c += 1
+            if c + 1 <= self.n:
+                self.ops += 1
+                if self.h[c + 1][key] < self.h[c][key]:
+                    c += 1
+            self.ops += 1
             if self.h[c][key] >= last[key]:
                 break
             self.h[i] = self.h[c]

@@ -52,7 +52,7 @@ def levelorder(t):
     out = []
     if not t:
         return out
-    q = CircularQueue(256)
+    q = CircularQueue(count_nodes(t) + 1)          # 容量依節點數決定，樹再大也不會溢位
     q.addq(t)
     while not q.is_empty():
         x = q.deleteq()
@@ -100,7 +100,7 @@ def is_complete(t):
     """完全二元樹：層序走訪遇到第一個空位後，不可再出現節點"""
     if not t:
         return True
-    q, seen_null = CircularQueue(512), False
+    q, seen_null = CircularQueue(2 * count_nodes(t) + 2), False   # 空位也會進佇列：最多 2n+1 個
     q.addq(t)
     while not q.is_empty():
         x = q.deleteq()

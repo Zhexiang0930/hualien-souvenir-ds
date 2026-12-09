@@ -299,3 +299,25 @@ table.t th { white-space: nowrap; }
   .page-head .story { -webkit-line-clamp: 4; }
   input, select { max-width: 100%; }
 }
+
+/* ---------- 自我檢測 / 餘震 ---------- */
+.check-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 0 14px; }
+.check-item { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; border-top: 1px dashed var(--line); }
+.check-item:first-of-type { border-top: 0; }
+.check-item .ck { width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: bold; }
+.check-item.ok .ck { background: #d8f0df; color: #2f7d4f; }
+.check-item.bad .ck { background: #fbdcdc; color: var(--red); }
+.check-item .note { margin: 2px 0 0; }
+.check-sum .result { font-size: 16px; }
+.card.quake { border-left: 5px solid var(--red); }
+.quake-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.8; min-width: 240px; }
+@media (max-width: 760px) {
+  .chart-grid, .check-list { grid-template-columns: 1fr; }
+  .chart-grid svg { width: 100%; height: auto; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+/* Python 狀態移到右下角，不再擋住側邊欄最後幾個分頁；提示訊息往上移 */
+.api-status { left: auto; right: 10px; bottom: 8px; width: auto; max-width: 340px; opacity: .92; }
+#toasts { bottom: 44px; }
+body.nav-mini .api-status { width: auto; height: auto; font-size: 11px; }
+body.nav-mini .api-status::before { content: none; }

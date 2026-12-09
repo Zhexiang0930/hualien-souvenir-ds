@@ -9,7 +9,7 @@ UI.register({
   concepts: ['老鼠走迷宮', '堆疊結構（回溯）', '佇列（BFS）', '陣列空間表示法（二維 mark 陣列）'],
   complexity: ['堆疊回溯 O(m·n)', 'BFS 最短路徑 O(m·n)'],
   build(root) {
-    this.dirs = UI.select([[8, '8 個方向（課本版）'], [4, '4 個方向']], 8);
+    this.dirs = UI.select([[8, '8 個方向（課本版）'], ['safe', '8 個方向（不可切角）'], [4, '4 個方向']], 8);
     this.grid = UI.h('div', { class: 'cells' }); this.side = UI.h('div', { style: 'min-width:260px' });
     const card = UI.h('div', { class: 'card' }, [
       UI.h('div', { class: 'ctrl' }, [UI.field('移動方向', this.dirs), UI.btn('堆疊回溯 (DFS)', () => this.run('stack')), UI.btn('BFS 最短路徑', () => this.run('bfs')),
@@ -41,7 +41,7 @@ UI.register({
     }
   },
   run(kind) {
-    const dirs = +this.dirs.value, E = this.end();
+    const dirs = this.dirs.value === 'safe' ? 'safe' : +this.dirs.value, E = this.end();
     const a = DS.mazeStackSteps(Store.maze, this.start, E, dirs), b = DS.mazeBFS(Store.maze, this.start, E, dirs);
     const r = kind === 'stack' ? a : b;
     const cnt = v => { let k = 0; v.forEach(row => row.forEach(x => k += x ? 1 : 0)); return k; };
@@ -202,7 +202,7 @@ UI.register({
     this.svg = UI.s('svg', { width: 800, height: 300 }); this.info = UI.h('div'); this.ino = UI.h('div', { class: 'arr' });
     const card = UI.h('div', { class: 'card' }, [UI.h('div', { class: 'ctrl' }, [UI.field('商品編號', this.key),
       UI.btn('搜尋', () => this.op('search')), UI.btn('插入（進一批貨）', () => this.op('insert')), UI.btn('刪除', () => this.op('remove'), 'danger'),
-      UI.btn('依原陣列順序逐筆建樹', () => this.animateBuild(), 'ghost')])]);
+      UI.btn('依原陣列順序逐筆建樹', () => this.animateBuild(), 'ghost'), UI.btn('依編號由小到大插入（退化展示）', () => this.animateBuild(true), 'ghost')])]);
     root.appendChild(card);
     this.player = new Player(card);
     card.appendChild(UI.h('div', { style: 'overflow-x:auto' }, this.svg));
@@ -221,7 +221,9 @@ UI.register({
   },
   draw(root, hl) { UI.drawTree(this.svg, root, { label: n => this.lbl(n), nodeW: 66, gapX: 70, cls: n => hl[n.id] || '' }); },
   op(kind) {
-    const key = +this.key.value, t = this.buildTree();
+    const raw = String(this.key.value).trim(), key = +raw;
+    if (raw === '' || !Number.isInteger(key) || key < 1 || key > 999) { UI.toast('請輸入 1～999 的整數商品編號', 'bad'); this.key.focus(); return; }
+    const t = this.buildTree();
     let r, msg;
     if (kind === 'search') { r = t.search(key); msg = r.found ? '找到商品 ' + key + '：' + r.found.data.name + '（' + Store.zoneName(r.found.data.zone) + '，' + r.found.data.weight + 'kg）' : '找不到商品 ' + key; }
     if (kind === 'insert') {
@@ -252,9 +254,14 @@ UI.register({
       } else this.draw(t.root, hl);
     }, true);
   },
-  animateBuild() {
-    const list = Store.products, t = new DS.BST(), steps = [];
+  animateBuild(sorted) {
+    /* sorted = true：依編號由小到大插入，每個新節點都接在最右邊，BST 退化成一條鏈，搜尋變成 O(n) */
+    const list = sorted ? DS.insertionSortSteps(Store.products, 'id', true).sorted : Store.products, t = new DS.BST(), steps = [];
     list.forEach(p => { const r = t.insert(p.id, p); steps.push({ root: DS.clone(t.root), key: p.id, msg: '插入 ' + p.id + '（' + p.name + '），經過 ' + r.path.length + ' 個節點' }); });
+    const h = DS.height(t.root);
+    steps.push({ root: DS.clone(t.root), msg: sorted
+      ? '退化成一條鏈：' + list.length + ' 筆資料，樹高 ' + h + '，搜尋最壞要比較 ' + h + ' 次 = O(n)。所以實務上會用 AVL / 紅黑樹等平衡樹，讓樹高維持 O(log n)。'
+      : '建樹完成：' + list.length + ' 筆資料，樹高 ' + h + '。' });
     this.player.load(steps, st => this.draw(st.root, {}), true);
   }
 });

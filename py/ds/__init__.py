@@ -14,6 +14,7 @@ from .selection import winner_tree_steps, loser_tree_steps
 from .knapsack import knapsack01, knapsack_greedy
 from .graph import adjacency, dfs_steps, bfs_steps, dijkstra_steps, dijkstra_heap, path_to, kruskal_steps, prim_steps, sollin_steps
 from .benchmark import benchmark, random_graph
+from .selftest import self_test
 
 # 前端名稱 → Python 函式
 FUNCTIONS = {
@@ -30,7 +31,7 @@ FUNCTIONS = {
     'knapsack01': knapsack01, 'knapsackGreedy': knapsack_greedy,
     'adjacency': adjacency, 'dfsSteps': dfs_steps, 'bfsSteps': bfs_steps, 'dijkstraSteps': dijkstra_steps, 'dijkstraHeap': dijkstra_heap,
     'pathTo': path_to, 'kruskalSteps': kruskal_steps, 'primSteps': prim_steps, 'sollinSteps': sollin_steps,
-    'benchmark': benchmark, 'randomGraph': random_graph,
+    'benchmark': benchmark, 'randomGraph': random_graph, 'selfTest': self_test,
 }
 
 # 前端可以 new 的類別，以及方法名稱對照

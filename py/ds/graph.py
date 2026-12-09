@@ -67,9 +67,11 @@ def dijkstra_steps(n, edges, s):
     prev = [s if (cost[s][i] < INF and i != s) else -1 for i in range(n)]
     found[s] = True
     steps = [{'dist': dist[:], 'found': found[:], 'prev': prev[:], 'cur': s, 'msg': '起點 ' + js(s) + '，dist 初始化為直接相連的成本'}]
+    ops = 0
     for _ in range(n - 1):
         u, mn = -1, INF
         for j in range(n):                         # 找未確定中最近的頂點
+            ops += 1
             if not found[j] and dist[j] < mn:
                 mn, u = dist[j], j
         if u == -1:
@@ -77,13 +79,14 @@ def dijkstra_steps(n, edges, s):
         found[u] = True
         upd = []
         for w in range(n):
+            ops += 1
             if not found[w] and dist[u] + cost[u][w] < dist[w]:
                 dist[w] = dist[u] + cost[u][w]
                 prev[w] = u
                 upd.append(w)
         steps.append({'dist': dist[:], 'found': found[:], 'prev': prev[:], 'cur': u,
                       'msg': '選出未確定中最近的 ' + js(u) + '（dist=' + js(mn) + '），更新 ' + (', '.join(js(x) for x in upd) if upd else '無')})
-    return {'dist': dist, 'prev': prev, 'steps': steps}
+    return {'dist': dist, 'prev': prev, 'steps': steps, 'ops': ops}
 
 
 def path_to(prev, t):
@@ -102,7 +105,6 @@ def dijkstra_heap(n, edges, s):
     h.insert({'name': js(s), 'v': s, 'd': 0}, 'd')
     while h.size():
         x = h.delete_min('d')
-        ops += 1 + math.ceil(math.log2(h.size() + 1))
         if done[x['v']]:
             continue
         done[x['v']] = True
@@ -112,8 +114,7 @@ def dijkstra_heap(n, edges, s):
                 dist[a['v']] = dist[x['v']] + a['w']
                 prev[a['v']] = x['v']
                 h.insert({'name': js(a['v']), 'v': a['v'], 'd': dist[a['v']]}, 'd')
-                ops += 1 + math.ceil(math.log2(h.size()))
-    return {'dist': dist, 'prev': prev, 'ops': ops}
+    return {'dist': dist, 'prev': prev, 'ops': ops + h.ops}      # 實際計數：鬆弛次數 + Heap 比較次數
 
 
 def kruskal_steps(n, edges):
@@ -178,7 +179,10 @@ def sollin_steps(n, edges):
             for c in (a, b):
                 if c not in cheapest or e['w'] < edges[cheapest[c]]['w'] or (e['w'] == edges[cheapest[c]]['w'] and i < cheapest[c]):
                     cheapest[c] = i
-        picks = [cheapest[c] for c in sorted(cheapest)]    # 依元件編號順序
+        picks = []                                         # 依元件編號順序；兩個元件可能挑中同一條邊，只留一次
+        for c in sorted(cheapest):
+            if cheapest[c] not in picks:
+                picks.append(cheapest[c])
         if not picks:
             break
         added = 0

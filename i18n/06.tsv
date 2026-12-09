@@ -1,0 +1,118 @@
+排序	Sorting	Pengurutan	Isihan
+插入排序 / 二分插入排序	Insertion sort / binary insertion sort	Insertion sort / binary insertion sort	Isihan sisipan / sisipan binari
+插入排序是穩定排序	Insertion sort is stable	Insertion sort bersifat stabil	Isihan sisipan adalah stabil
+矩陣	Matrix	Matriks	Matriks
+一般轉置 = 快速轉置 = 二維陣列轉置	Simple = fast = 2D-array transpose	Transpose biasa = cepat = array 2D	Transpos biasa = pantas = tatasusunan 2D
+Stack 後進先出 LIFO	Stack is last-in first-out (LIFO)	Stack terakhir masuk pertama keluar (LIFO)	Tindanan masuk akhir keluar dahulu (LIFO)
+環狀佇列 先進先出 FIFO	Circular queue is first-in first-out (FIFO)	Antrean melingkar pertama masuk pertama keluar (FIFO)	Baris gilir bulat masuk dahulu keluar dahulu (FIFO)
+遞迴	Recursion	Rekursi	Rekursi
+老鼠走迷宮：堆疊可行、BFS 最短	Rat in a maze: stack finds a path, BFS the shortest	Tikus labirin: stack menemukan jalur, BFS terpendek	Tikus labirin: tindanan menemui laluan, BFS terpendek
+迷宮不可切角（機器人不能斜穿夾縫）	Maze without corner-cutting (no squeezing between racks)	Labirin tanpa potong sudut (tak menyelip di antara rak)	Labirin tanpa potong sudut (tidak menyelit antara rak)
+樹	Trees	Pohon	Pokok
+二元搜尋樹 插入 / 搜尋 / 刪除	BST insert / search / delete	BST sisip / cari / hapus	BST sisip / cari / padam
+走訪與重建唯一二元樹	Traversals & rebuilding the unique tree	Traversal & bangun ulang pohon unik	Traversal & bina semula pokok unik
+完全二元樹判斷	Complete binary tree check	Cek pohon biner lengkap	Semakan pokok binari lengkap
+中序轉後序 + 運算式樹	Infix → postfix + expression tree	Infix → postfix + pohon ekspresi	Infix → postfix + pokok ungkapan
+優先佇列	Priority queues	Antrean prioritas	Baris gilir keutamaan
+Leftist Tree 合併	Leftist tree merge	Gabung Leftist Tree	Gabung Leftist Tree
+贏家樹 / 輸家樹 k 路合併	Winner / loser tree k-way merge	Gabung k-arah pohon pemenang / pecundang	Gabung k-hala pokok pemenang / kalah
+0/1 背包 DP = 暴力解	0/1 knapsack DP = brute force	Knapsack 0/1 DP = brute force	Knapsack 0/1 DP = brute force
+圖	Graphs	Graf	Graf
+Disjoint Set（加權合併 + 路徑壓縮）	Disjoint set (union by size + path compression)	Disjoint set (union by size + kompresi jalur)	Disjoint set (union by size + mampatan laluan)
+Dijkstra 最短路徑	Dijkstra shortest path	Jalur terpendek Dijkstra	Laluan terpendek Dijkstra
+最小成本生成樹（三種方法一致）	Minimum spanning tree (three methods agree)	Pohon rentang minimum (ketiga metode sama)	Pokok rentang minimum (ketiga-tiga kaedah sama)
+DFS / BFS 走訪	DFS / BFS traversal	Traversal DFS / BFS	Traversal DFS / BFS
+40 筆隨機重量，與氣泡排序結果相同	40 random weights; matches bubble sort	40 berat acak; sama dengan bubble sort	40 berat rawak; sama dengan isihan buih
+重量相同時保持原本順序（穩定排序）	Equal weights keep their original order (stable)	Berat sama tetap urutan awal (stabil)	Berat sama kekal susunan asal (stabil)
+50 次隨機 push/pop，容量自動加倍	50 random push/pop; capacity doubles automatically	50 push/pop acak; kapasitas otomatis berlipat	50 push/pop rawak; kapasiti berganda secara automatik
+80 次隨機 addq/deleteq，rear 繞回陣列開頭多次	80 random addq/deleteq; rear wraps around many times	80 addq/deleteq acak; rear berputar ke awal berkali-kali	80 addq/deleteq rawak; rear berpusing ke awal berkali-kali
+「不可切角」模式：每一步斜走時，旁邊兩格都是空地	No-corner-cutting: every diagonal step has both side cells free	Mode tanpa potong sudut: tiap langkah diagonal, dua sel samping kosong	Mod tanpa potong sudut: setiap langkah pepenjuru, dua sel sisi kosong
+30 個隨機編號：中序遞增、每個都找得到；刪除 12 個後仍是 BST	30 random IDs: inorder ascending, all found; still a BST after 12 deletions	30 ID acak: inorder menaik, semua ditemukan; tetap BST setelah 12 dihapus	30 ID rawak: inorder menaik, semua dijumpai; masih BST selepas 12 dipadam
+15 節點隨機樹：用 中序＋前序／後序／層序 重建，三棵都和原樹相同	15-node random tree: rebuilt from inorder + pre/post/level order, all three match	Pohon acak 15 simpul: dibangun ulang dari inorder + pre/post/level, ketiganya sama	Pokok rawak 15 nod: dibina semula dari inorder + pre/post/level, ketiga-tiganya sama
+40 項工作：每個父節點 ≤ 子節點，deleteMin 依序取出	40 jobs: every parent ≤ children, deleteMin comes out in order	40 tugas: tiap induk ≤ anak, deleteMin keluar berurutan	40 tugas: setiap induk ≤ anak, deleteMin keluar mengikut tertib
+兩組各 15 項合併：每個節點 s(左) ≥ s(右)，依序取出正確	Two teams of 15 merged: every node s(left) ≥ s(right), correct order	Dua tim @15 digabung: tiap simpul s(kiri) ≥ s(kanan), urutan benar	Dua pasukan @15 digabung: setiap nod s(kiri) ≥ s(kanan), tertib betul
+矩陣、	matrix,	matriks,	matriks,
+個非零項，與直接轉置二維陣列相同	non-zeros; matches transposing the 2D array	non-nol; sama dengan transpose array 2D	bukan sifar; sama dengan transpos tatasusunan 2D
+次搬運 = 2^	moves = 2^	pindahan = 2^	alihan = 2^
+−1，過程中大箱永遠在小箱下面	−1, a bigger box is never on a smaller one	−1, kotak besar tak pernah di atas yang kecil	−1, kotak besar tidak pernah di atas yang kecil
+隨機倉庫：堆疊找到	Random warehouse: stack found	Gudang acak: stack menemukan	Gudang rawak: tindanan menemui
+步可行路徑，BFS	-step path, BFS	langkah jalur, BFS	langkah laluan, BFS
+步 = 真正最短	steps = true shortest	langkah = benar terpendek	langkah = benar-benar terpendek
+用陣列編號法對照：	Checked with array numbering:	Dicek dengan penomoran array:	Disemak dengan penomboran tatasusunan:
+完全二元樹	complete binary tree	pohon biner lengkap	pokok binari lengkap
+不是	not	bukan	bukan
+後序	Postfix	Postfix	Postfix
+，運算式樹算出	, expression tree evaluates to	, pohon ekspresi menghasilkan	, pokok ungkapan menghasilkan
+個據點的已排序序列合併，贏家樹與輸家樹輸出都正確	sorted site runs merged; winner and loser tree outputs both correct	run terurut lokasi digabung; keluaran pohon pemenang & pecundang benar	run terisih lokasi digabung; output pokok pemenang & kalah betul
+12 批貨、上限	12 batches, limit	12 batch, batas	12 kelompok, had
+kg：DP = 暴力列舉 4096 種 =	kg: DP = brute force over 4096 sets =	kg: DP = brute force 4096 kombinasi =	kg: DP = brute force 4096 gabungan =
+個據點隨機合併：與逐一改名的結果相同，根節點記錄的大小正確	sites merged randomly: matches naive relabelling; root sizes correct	lokasi digabung acak: sama dengan pelabelan ulang; ukuran akar benar	lokasi digabung rawak: sama dengan pelabelan semula; saiz akar betul
+頂點	vertices	simpul	bucu
+條邊：陣列版 = Heap 版 = Bellman-Ford	edges: array = heap = Bellman-Ford	sisi: array = heap = Bellman-Ford	sisi: tatasusunan = heap = Bellman-Ford
+條邊、不成環	edges, no cycle	sisi, tanpa siklus	sisi, tiada kitaran
+DFS 與 BFS 都恰好拜訪全部	DFS and BFS each visit all	DFS dan BFS masing-masing mengunjungi semua	DFS dan BFS masing-masing melawati semua
+個據點各一次	sites exactly once	lokasi tepat sekali	lokasi tepat sekali
+例外：	Error:	Galat:	Ralat:
+pop 結果不符	pop result mismatch	hasil pop tidak cocok	hasil pop tidak sepadan
+deleteq 結果不符	deleteq result mismatch	hasil deleteq tidak cocok	hasil deleteq tidak sepadan
+8 個方向（不可切角）	8 directions (no corner-cutting)	8 arah (tanpa potong sudut)	8 arah (tanpa potong sudut)
+依編號由小到大插入（退化展示）	Insert IDs in order (degenerate demo)	Sisip ID berurutan (demo degenerasi)	Sisip ID mengikut tertib (demo degenerasi)
+請輸入 1～999 的整數商品編號	Enter an integer product ID from 1 to 999	Masukkan ID produk bilangan bulat 1–999	Masukkan ID produk integer 1–999
+退化成一條鏈：	Degenerated into a chain:	Merosot jadi rantai:	Merosot menjadi rantai:
+筆資料，樹高	records, height	record, tinggi	rekod, tinggi
+，搜尋最壞要比較	, worst-case search compares	, pencarian terburuk membandingkan	, carian terburuk membanding
+次 = O(n)。所以實務上會用 AVL / 紅黑樹等平衡樹，讓樹高維持 O(log n)。	times = O(n). That's why real systems use balanced trees (AVL, red-black) to keep height O(log n).	kali = O(n). Karena itu sistem nyata memakai pohon seimbang (AVL, red-black) agar tinggi tetap O(log n).	kali = O(n). Sebab itu sistem sebenar guna pokok seimbang (AVL, merah-hitam) supaya tinggi kekal O(log n).
+建樹完成：	Tree built:	Pohon selesai:	Pokok siap:
+陣列版每回合掃描全部頂點（實際計數）：	Array version scans all vertices each round (measured):	Versi array memindai semua simpul tiap putaran (terukur):	Versi tatasusunan imbas semua bucu setiap pusingan (diukur):
+Heap 版用 Min Heap 取最近頂點（實際計數）：	Heap version takes the nearest vertex from a Min Heap (measured):	Versi heap mengambil simpul terdekat dari Min Heap (terukur):	Versi heap ambil bucu terdekat dari Min Heap (diukur):
+⚡ 餘震事件	⚡ Aftershock	⚡ Gempa susulan	⚡ Gegaran susulan
+↩ 復原震前狀態	↩ Undo aftershock	↩ Pulihkan sebelum gempa	↩ Pulihkan sebelum gempa
+道路中斷：	Road cut:	Jalan putus:	Jalan terputus:
+冷藏倉貨架倒塌：(	Cold store rack collapsed: (	Rak gudang dingin roboh: (	Rak stor sejuk runtuh: (
+配送總里程（到各據點）	Total delivery distance (to every site)	Total jarak kirim (ke semua lokasi)	Jumlah jarak hantar (ke semua lokasi)
+無法到達的據點	Unreachable sites	Lokasi tak terjangkau	Lokasi tidak boleh dicapai
+揀貨路徑（BFS）	Picking path (BFS)	Jalur ambil barang (BFS)	Laluan pemetikan (BFS)
+最少修路長度（MST）	Minimum repair length (MST)	Panjang perbaikan minimum (MST)	Panjang pembaikan minimum (MST)
+不變	no change	tetap	tiada perubahan
+⚡ 餘震影響分析	⚡ Aftershock impact	⚡ Dampak gempa susulan	⚡ Kesan gegaran susulan
+項目	Item	Butir	Perkara
+震前	Before	Sebelum	Sebelum
+震後	After	Sesudah	Selepas
+變化	Change	Perubahan	Perubahan
+同一套資料結構與演算法自動重算：Dijkstra 改走其他道路、BFS 重新規劃揀貨路線、MST 重新挑選要修的路。可以連按多次模擬更大的災情，或按「復原震前狀態」。	The same data structures and algorithms recompute automatically: Dijkstra reroutes, BFS replans the picking path, the MST re-picks roads to repair. Press repeatedly for bigger damage, or "Undo aftershock".	Struktur data dan algoritma yang sama menghitung ulang otomatis: Dijkstra mencari rute lain, BFS merencanakan ulang jalur ambil, MST memilih ulang jalan yang diperbaiki. Tekan berulang untuk kerusakan lebih besar, atau "Pulihkan sebelum gempa".	Struktur data dan algoritma yang sama mengira semula secara automatik: Dijkstra mencari laluan lain, BFS merancang semula laluan pemetikan, MST memilih semula jalan untuk dibaiki. Tekan berulang kali untuk kerosakan lebih besar, atau "Pulihkan sebelum gempa".
+餘震發生！已重新計算整條產銷流程	Aftershock! The whole supply chain was recomputed	Gempa susulan! Seluruh rantai pasok dihitung ulang	Gegaran susulan! Seluruh rantaian bekalan dikira semula
+目前沒有餘震紀錄	No aftershock to undo	Tidak ada gempa susulan untuk dipulihkan	Tiada gegaran susulan untuk dipulihkan
+已復原震前狀態	Restored pre-aftershock state	Keadaan sebelum gempa dipulihkan	Keadaan sebelum gempa dipulihkan
+修路計畫：Prim（陣列）vs Kruskal（稀疏圖）	Road repair: Prim (array) vs Kruskal (sparse graph)	Perbaikan jalan: Prim (array) vs Kruskal (graf jarang)	Pembaikan jalan: Prim (tatasusunan) vs Kruskal (graf jarang)
+Prim 陣列版（實測次數）	Prim array (measured)	Prim array (terukur)	Prim tatasusunan (diukur)
+Kruskal（實測次數）	Kruskal (measured)	Kruskal (terukur)	Kruskal (diukur)
+兩者總成本相同。稀疏圖（邊少）時 Kruskal 較有利；稠密圖（邊接近 n²）時 Prim 較有利。Kruskal 的次數包含 Heap 比較與 Disjoint Set 的 find 步數。	Same total cost. Kruskal suits sparse graphs; Prim suits dense ones (edges near n²). Kruskal's count includes heap comparisons and disjoint-set find steps.	Total biaya sama. Kruskal cocok untuk graf jarang; Prim untuk graf padat (sisi mendekati n²). Hitungan Kruskal termasuk perbandingan heap dan langkah find disjoint set.	Jumlah kos sama. Kruskal sesuai untuk graf jarang; Prim untuk graf padat (sisi hampir n²). Kiraan Kruskal termasuk perbandingan heap dan langkah find disjoint set.
+最小成本生成樹：Prim 陣列版 vs Prim Heap 版	MST: Prim array vs Prim heap	MST: Prim array vs Prim heap	MST: Prim tatasusunan vs Prim heap
+Prim 陣列版	Prim array	Prim array	Prim tatasusunan
+Prim Heap 版	Prim heap	Prim heap	Prim heap
+同一個 Prim 演算法，只把「找最近頂點」從掃描陣列改成 Min Heap。稀疏圖時差距隨 n 變大越來越明顯，總成本完全相同。	The same Prim algorithm, but "find the nearest vertex" uses a Min Heap instead of scanning an array. On sparse graphs the gap grows with n; total cost is identical.	Algoritma Prim yang sama, tetapi "cari simpul terdekat" memakai Min Heap, bukan memindai array. Pada graf jarang selisihnya makin besar seiring n; total biaya identik.	Algoritma Prim yang sama, tetapi "cari bucu terdekat" guna Min Heap, bukan imbas tatasusunan. Pada graf jarang jurangnya bertambah dengan n; jumlah kos sama.
+貨車裝載：背包 2D 表 vs 1D 滾動陣列（記憶體）	Truck loading: knapsack 2D table vs 1D rolling array (memory)	Muat truk: tabel 2D knapsack vs array 1D bergulir (memori)	Muatan lori: jadual 2D knapsack vs tatasusunan 1D bergolek (memori)
+2D 表（格數）	2D table (cells)	Tabel 2D (sel)	Jadual 2D (sel)
+1D 陣列（格數）	1D array (cells)	Array 1D (sel)	Tatasusunan 1D (sel)
+40 批貨、載重上限 W = 橫軸。2D 表要存 (n+1)×(W+1) 格；只保留一列、由大到小更新的 1D 陣列只要 W+1 格，算出的最佳價值完全相同。這組比的是空間，不是時間。	40 batches, capacity W on the x-axis. The 2D table stores (n+1)×(W+1) cells; a single row updated from high to low needs only W+1 cells, with the same best value. This pair compares space, not time.	40 batch, kapasitas W di sumbu x. Tabel 2D menyimpan (n+1)×(W+1) sel; satu baris yang diperbarui dari besar ke kecil hanya butuh W+1 sel, nilai terbaik sama. Pasangan ini membandingkan ruang, bukan waktu.	40 kelompok, kapasiti W pada paksi x. Jadual 2D simpan (n+1)×(W+1) sel; satu baris dikemas kini dari besar ke kecil hanya perlu W+1 sel, nilai terbaik sama. Pasangan ini membanding ruang, bukan masa.
+組實驗完成	experiments done	eksperimen selesai	eksperimen selesai
+載重上限 W	Capacity W	Kapasitas W	Kapasiti W
+自我檢測	Self-test	Uji mandiri	Ujian kendiri
+13. 自我檢測：隨機資料自動驗證全部資料結構	13. Self-test: verify every data structure with random data	13. Uji mandiri: verifikasi semua struktur data dengan data acak	13. Ujian kendiri: sahkan semua struktur data dengan data rawak
+每按一次就重新產生一批亂數資料，把系統裡的資料結構與演算法全部跑一遍，再用最直接的方法對照答案：排序對照氣泡排序、背包 DP 對照暴力列舉 4096 種組合、Dijkstra 對照 Bellman-Ford、三種最小生成樹互相比對……全部通過就代表這些手寫的程式在任意資料下都正確。	Each press generates fresh random data, runs every data structure and algorithm, and checks the answers the most direct way: sorting vs bubble sort, knapsack DP vs brute force over 4096 sets, Dijkstra vs Bellman-Ford, the three MSTs against each other… All green means the hand-written code is correct on arbitrary data.	Setiap tekan membuat data acak baru, menjalankan semua struktur data dan algoritma, lalu mengecek jawabannya dengan cara paling langsung: pengurutan vs bubble sort, DP knapsack vs brute force 4096 kombinasi, Dijkstra vs Bellman-Ford, ketiga MST saling dibandingkan… Semua hijau berarti kode tulisan tangan ini benar untuk data apa pun.	Setiap tekan menjana data rawak baru, menjalankan semua struktur data dan algoritma, lalu menyemak jawapan dengan cara paling langsung: isihan vs isihan buih, DP knapsack vs brute force 4096 gabungan, Dijkstra vs Bellman-Ford, ketiga-tiga MST dibanding sesama sendiri… Semua hijau bermakna kod tulisan sendiri ini betul untuk sebarang data.
+正確性驗證	Correctness checks	Verifikasi kebenaran	Pengesahan ketepatan
+隨機測試	Random testing	Pengujian acak	Ujian rawak
+交叉比對	Cross-checking	Pemeriksaan silang	Semakan silang
+按一次約 0.1～0.5 秒	About 0.1–0.5 s per run	Sekitar 0,1–0,5 dtk per jalan	Kira-kira 0.1–0.5 s setiap larian
+隨機	random	acak	rawak
+亂數種子	Random seed	Seed acak	Benih rawak
+▶ 開始自我檢測	▶ Run self-test	▶ Jalankan uji mandiri	▶ Jalankan ujian kendiri
+亂數種子（可留空）	Random seed (optional)	Seed acak (opsional)	Benih rawak (pilihan)
+種子相同就會產生相同的測試資料，方便老師重現；留空則每次都不一樣。	The same seed gives the same test data, so results can be reproduced; leave it blank for new data each time.	Seed yang sama menghasilkan data uji yang sama sehingga bisa diulang; kosongkan untuk data baru tiap kali.	Benih yang sama menghasilkan data ujian yang sama supaya boleh diulang; biarkan kosong untuk data baru setiap kali.
+✔ 全部通過	✔ All passed	✔ Semua lulus	✔ Semua lulus
+✘ 有項目未通過	✘ Some checks failed	✘ Ada yang gagal	✘ Ada yang gagal
+（亂數種子	(random seed	(seed acak	(benih rawak
+自我檢測全部通過	Self-test: all passed	Uji mandiri: semua lulus	Ujian kendiri: semua lulus
+有項目未通過，請查看紅色項目	Some checks failed; see the red items	Ada yang gagal; lihat butir merah	Ada yang gagal; lihat perkara merah
+2D 表	2D table	Tabel 2D	Jadual 2D
+1D 陣列	1D array	Array 1D	Tatasusunan 1D

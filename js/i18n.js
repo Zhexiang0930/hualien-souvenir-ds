@@ -92,7 +92,7 @@
     if (document.getElementById('lang-sel')) return;
     const head = document.querySelector('header'); if (!head) return;
     const box = document.createElement('div'); box.id = 'lang-box';
-    const sel = document.createElement('select'); sel.id = 'lang-sel'; sel.title = '🌐';
+    const sel = document.createElement('select'); sel.id = 'lang-sel'; sel.title = 'Language'; sel.setAttribute('aria-label', 'Language');
     LANGS.forEach(l => { const o = document.createElement('option'); o.value = l[0]; o.textContent = l[1]; if (l[0] === lang) o.selected = true; sel.appendChild(o); });
     sel.addEventListener('change', () => { try { localStorage.setItem(KEY, sel.value); } catch (e) {} location.reload(); });
     box.appendChild(document.createTextNode('🌐 ')); box.appendChild(sel);
