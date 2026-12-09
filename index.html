@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花蓮米與咖啡伴手禮產銷自動化系統｜東部產業自動化期末專題</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>🍚☕ 花蓮米與咖啡伴手禮產銷自動化系統</h1>
+    <div class="sub">富里・玉里稻米 × 瑞穗・舞鶴咖啡與茶 → 伴手禮店｜資料結構期末專題（東部產業自動化）</div>
+  </div>
+  <div class="stats" id="hdr-stats"></div>
+  <div id="hdr-tools"></div>
+  <div id="api-status" class="api-status">🐍 Python 載入中…</div>
+</header>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main id="main"></main>
+</div>
+<!-- 啟動畫面：等 Python（Pyodide）在瀏覽器裡準備好 -->
+<div id="boot">
+  <div class="boot-card">
+    <div class="boot-logo">🍚☕🐍</div>
+    <h2>花蓮米與咖啡伴手禮產銷自動化系統</h2>
+    <p id="boot-msg">準備中…</p>
+    <div class="boot-track"><div id="boot-bar"></div></div>
+    <p class="boot-note">所有資料結構與演算法都用 Python 手寫，透過 Pyodide 直接在瀏覽器裡執行，不需要安裝任何東西。</p>
+  </div>
+</div>
+<!-- Pyodide：編譯成 WebAssembly 的 Python（MPL-2.0 授權，檔案放在 vendor/pyodide/） -->
+<script src="vendor/pyodide/pyodide.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
