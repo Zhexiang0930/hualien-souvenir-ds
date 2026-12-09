@@ -1,0 +1,256 @@
+由小到大選邊、避免成環	Pick edges smallest first, avoid cycles	Pilih sisi terkecil dulu, hindari siklus	Pilih sisi terkecil dahulu, elak kitaran
+萬）→ 優先供貨；最低	×10k) → supply first; lowest	×10rb) → pasok duluan; terendah	×10k) → bekal dahulu; terendah
+貨車載重上限 (kg)	Truck capacity (kg)	Kapasitas truk (kg)	Had muatan lori (kg)
+選擇樹（贏家/輸家樹）	Selection trees (winner/loser)	Pohon seleksi (pemenang/pecundang)	Pokok pilihan (pemenang/kalah)
+（不足的以 ∞ 代替）	(missing slots filled with ∞)	(kekurangan diisi ∞)	(kekurangan diisi ∞)
+；兩種方法結果一致 ✔	; both methods agree ✔	; kedua metode sama ✔	; kedua-dua kaedah sama ✔
+25 項資料結構與演算法	25 data structures & algorithms	25 struktur data & algoritma	25 struktur data & algoritma
+BFS 找到最短路徑，共	BFS found the shortest path, total	BFS menemukan jalur terpendek, total	BFS menemui laluan terpendek, jumlah
+Heap 合併 O(n)	Heap merge O(n)	Gabung Heap O(n)	Gabung Heap O(n)
+Postorder 後序	Postorder	Postorder	Postorder
+Prim（理論量 n²）	Prim (theory n²)	Prim (teori n²)	Prim (teori n²)
+km（三種方法結果一致）	km (all three methods agree)	km (ketiga metode sama)	km (ketiga-tiga kaedah sama)
+② 據點分析：據點管理樹	② Site analysis: site tree	② Analisis lokasi: pohon lokasi	② Analisis lokasi: pokok lokasi
+⑥ 商品建檔：二元搜尋樹	⑥ Product index: BST	⑥ Indeks produk: BST	⑥ Indeks produk: BST
+中序：左 → 根 → 右	Inorder: left → root → right	Inorder: kiri → akar → kanan	Inorder: kiri → akar → kanan
+二分插入排序（比較次數）	Binary insertion sort (comparisons)	Binary insertion sort (perbandingan)	Isihan sisipan binari (perbandingan)
+個 run，補成 k =	runs, padded to k =	run, dilengkapi jadi k =	run, ditambah menjadi k =
+倍）：原始方法操作次數變	×): basic method operations become	×): operasi metode asli menjadi	×): operasi kaedah asal menjadi
+出貨：front 前進到	Ship: front moves to	Kirim: front maju ke	Hantar: front maju ke
+利潤計算式轉換與運算式樹	Profit formula & expression tree	Rumus laba & pohon ekspresi	Formula untung & pokok ungkapan
+前序：根 → 左 → 右	Preorder: root → left → right	Preorder: akar → kiri → kanan	Preorder: akar → kiri → kanan
+商品出貨順序（環狀佇列）	Shipping order (circular queue)	Urutan kirim (antrean melingkar)	Urutan hantar (baris gilir bulat)
+堆疊是空的，無法 pop	Stack is empty, cannot pop	Stack kosong, tidak bisa pop	Tindanan kosong, tidak boleh pop
+已重設：每個據點自成一組	Reset: each site is its own group	Direset: tiap lokasi satu grup	Ditetap semula: setiap lokasi satu kumpulan
+序列無法對應到唯一二元樹	Sequences don't define a unique tree	Urutan tidak membentuk pohon unik	Jujukan tidak membentuk pokok unik
+後序（postfix）：	Postfix:	Postfix:	Postfix:
+後序：左 → 右 → 根	Postorder: left → right → root	Postorder: kiri → kanan → akar	Postorder: kiri → kanan → akar
+找出產值最低與最高的據點	Find lowest & highest-output sites	Cari lokasi produksi terendah & tertinggi	Cari lokasi output terendah & tertinggi
+格）；BFS 最短路徑：	cells); BFS shortest path:	sel); jalur terpendek BFS:	sel); laluan terpendek BFS:
+滿二元樹 n=2^k−1	Full binary tree n=2^k−1	Pohon biner penuh n=2^k−1	Pokok binari penuh n=2^k−1
+烘豆機操作步驟、迷宮回溯	Roaster steps, maze backtracking	Langkah roaster, backtrack labirin	Langkah pemanggang, jejak balik labirin
+背包 DP O(n·W)	Knapsack DP O(n·W)	DP knapsack O(n·W)	DP knapsack O(n·W)
+被稱為「馬來西亞的米倉」	known as "the Rice Bowl of Malaysia"	dijuluki "Lumbung Padi Malaysia"	dikenali sebagai "Jelapang Padi Malaysia"
+請先按「重新建立兩棵樹」	First press "Rebuild both trees"	Tekan dulu "Bangun ulang kedua pohon"	Tekan dahulu "Bina semula kedua-dua pokok"
+逐筆搜尋（平均比較次數）	Linear search (avg comparisons)	Pencarian linear (rata-rata perbandingan)	Carian linear (purata perbandingan)
+道路中斷，配送繞路成本高	Roads cut, detours are costly	Jalan putus, memutar mahal	Jalan terputus, lencongan mahal
+配送貨車超載或裝載效益差	Trucks overloaded or poorly loaded	Truk kelebihan muatan atau kurang efisien	Lori terlebih muatan atau kurang cekap
+離開簡報模式 (Esc)	Exit presentation (Esc)	Keluar mode presentasi (Esc)	Keluar mod pembentangan (Esc)
+6. 商品查詢：二元搜尋樹	6. Product lookup: BST	6. Cari produk: BST	6. Carian produk: BST
+BFS 巡查可到達的據點：	BFS visits reachable sites:	BFS memeriksa lokasi terjangkau:	BFS memeriksa lokasi yang boleh dicapai:
+find 查詢 A 的群組	find A's group	find grup A	find kumpulan A
+⚠ Python 尚未載入	⚠ Python not loaded yet	⚠ Python belum dimuat	⚠ Python belum dimuatkan
+一般轉置 (Simple)	Simple transpose	Transpose biasa (Simple)	Transpos biasa (Simple)
+個通路），列為優先備貨品項	channels) → priority stock items	kanal) → barang stok prioritas	saluran) → item stok keutamaan
+兩者已在同一群組，不需合併	Already in the same group, no merge needed	Sudah satu grup, tak perlu digabung	Sudah dalam kumpulan sama, tidak perlu gabung
+前序/中序/後序算式表示式	Prefix/infix/postfix expressions	Ekspresi prefix/infix/postfix	Ungkapan prefix/infix/postfix
+合併後 deleteMin	deleteMin after merge	deleteMin setelah gabung	deleteMin selepas gabung
+定義商品、生產工作、配送車	Defines Product, Job, Van	Mendefinisikan Produk, Tugas, Van	Mentakrifkan Produk, Tugas, Van
+抽象資料型態（ADT）定義	Abstract data types (ADT)	Tipe data abstrak (ADT)	Jenis data abstrak (ADT)
+按「執行全部實驗」產生數據	Press "Run all experiments" to get data	Tekan "Jalankan semua eksperimen" untuk data	Tekan "Jalankan semua eksperimen" untuk data
+按「播放」或「下一步」開始	Press "Play" or "Next" to start	Tekan "Putar" atau "Berikutnya" untuk mulai	Tekan "Main" atau "Seterusnya" untuk mula
+揀貨機器人在震後倉庫的路徑	Picking robot path in the damaged warehouse	Jalur robot pemetik di gudang pascagempa	Laluan robot pemetik di gudang selepas gempa
+最短路徑 Dijkstra	Shortest path (Dijkstra)	Jalur terpendek Dijkstra	Laluan terpendek Dijkstra
+格，顯示最上面 12 格）	cells, showing top 12)	sel, menampilkan 12 teratas)	sel, memaparkan 12 teratas)
+步 → 採用 BFS 路線	steps → use BFS route	langkah → pakai rute BFS	langkah → guna laluan BFS
+產值最高 / 最低（萬元）	Highest / lowest output (NT$10k)	Produksi tertinggi / terendah (NT$10rb)	Output tertinggi / terendah (NT$10k)
+逐階段執行（按一次跑一步）	Step mode (one stage per click)	Mode langkah (satu tahap per klik)	Mod langkah (satu peringkat setiap klik)
+點擊切換道路「中斷／通行」	Click a road to toggle "cut / open"	Klik jalan untuk ubah "putus / buka"	Klik jalan untuk tukar "putus / buka"
+🐍 Python 載入中…	🐍 Loading Python…	🐍 Memuat Python…	🐍 Memuatkan Python…
+Level order 層序	Level order	Level order	Level order
+Min Heap（全部工作）	Min Heap (all jobs)	Min Heap (semua tugas)	Min Heap (semua tugas)
+] 行號相符 → 放入 b[	] column matches → put into b[	] kolom cocok → masukkan ke b[	] lajur sepadan → masukkan ke b[
+三元組（含標頭 a[0]）：	Triples (with header a[0]):	Triple (dengan header a[0]):	Triple (dengan pengepala a[0]):
+北蘇門答臘，以曼特寧咖啡聞名	North Sumatra, famous for Mandheling coffee	Sumatra Utara, terkenal dengan kopi Mandailing	Sumatera Utara, terkenal dengan kopi Mandheling
+各通路 × 各品項的訂購箱數	Boxes ordered per channel × item	Jumlah kotak per kanal × barang	Bilangan kotak setiap saluran × item
+圖不連通，只能得到生成森林。	Graph is disconnected; only a spanning forest.	Graf tidak terhubung; hanya hutan rentang.	Graf tidak bersambung; hanya hutan rentang.
+層序：用佇列一層一層由左到右	Level order: queue, level by level, left to right	Level order: antrean, per tingkat, kiri ke kanan	Level order: baris gilir, aras demi aras, kiri ke kanan
+批依序排入出貨佇列；貨車上限	batches queued for shipping; truck limit	batch masuk antrean kirim; batas truk	kelompok dalam baris gilir; had lori
+揀貨機器人找到路徑：堆疊回溯	Robot found a path: stack backtracking	Robot menemukan jalur: backtrack stack	Robot menemui laluan: jejak balik tindanan
+每輸出一筆 O(log k)	O(log k) per output	O(log k) per keluaran	O(log k) setiap output
+貨車載重問題（0/1 背包）	Truck loading (0/1 knapsack)	Muatan truk (knapsack 0/1)	Muatan lori (knapsack 0/1)
+輸家樹 Loser Tree	Loser Tree	Pohon Pecundang (Loser Tree)	Pokok Kalah (Loser Tree)
+陣列空間計算與陣列空間表示法	Array space & memory layout	Ruang array & tata letak memori	Ruang tatasusunan & susun atur memori
+（空堆疊 top = −1）	(empty stack top = −1)	(stack kosong top = −1)	(tindanan kosong top = −1)
+)，把相鄰未走過的格子加入佇列	), enqueue unvisited neighbours	), masukkan tetangga belum dikunjungi ke antrean	), masukkan jiran belum dilawati ke baris gilir
+2. 通路訂單：稀疏矩陣與轉置	2. Channel orders: sparse matrix & transpose	2. Pesanan kanal: matriks jarang & transpose	2. Pesanan saluran: matriks jarang & transpos
+5. 公司據點管理樹（二元樹）	5. Company site tree (binary tree)	5. Pohon lokasi perusahaan (pohon biner)	5. Pokok lokasi syarikat (pokok binari)
+BFS 最短路徑 O(m·n)	BFS shortest path O(m·n)	Jalur terpendek BFS O(m·n)	Laluan terpendek BFS O(m·n)
+Row-major（以列為主）	Row-major	Row-major (utama baris)	Row-major (utama baris)
+⌨ 空白鍵 播放｜← → 逐步	⌨ Space play | ← → step	⌨ Spasi putar | ← → langkah	⌨ Ruang main | ← → langkah
+依重量、保存天數、價值排序商品	Sort products by weight, shelf life, value	Urutkan produk menurut berat, umur simpan, nilai	Isih produk ikut berat, jangka hayat, nilai
+個據點各自插入排序後，用輸家樹	sites each insertion-sorted, then a loser tree	lokasi diurutkan insertion sort, lalu pohon pecundang	lokasi diisih sisipan, kemudian pokok kalah
+初始陣列，a[0] 視為已排序	Initial array, a[0] counts as sorted	Array awal, a[0] dianggap terurut	Tatasusunan awal, a[0] dianggap terisih
+包裝組人手不足 → 併入加工組	Packing team short-staffed → merge into processing	Tim kemas kekurangan orang → gabung ke tim olah	Pasukan bungkus kurang orang → gabung ke pasukan proses
+取出最緊急 deleteMin	Take most urgent (deleteMin)	Ambil paling mendesak (deleteMin)	Ambil paling mendesak (deleteMin)
+完滿（每節點 0 或 2 子）	Proper (each node 0 or 2 children)	Proper (tiap simpul 0 atau 2 anak)	Proper (setiap nod 0 atau 2 anak)
+批依商品編號建成 BST（高度	batches built into a BST by ID (height	batch dibangun jadi BST per ID (tinggi	kelompok dibina menjadi BST ikut ID (tinggi
+次；若用陣列逐筆找，最壞需比較	; a linear array search could need up to	; pencarian linear array bisa butuh hingga	; carian linear boleh perlukan sehingga
+米袋與咖啡貨箱在三個棧板間搬移	Move rice & coffee boxes across three pallets	Pindahkan kotak beras & kopi antar tiga palet	Alih kotak beras & kopi antara tiga palet
+終點無法到達，請移除部分障礙。	Exit unreachable; remove some obstacles.	Tujuan tak terjangkau; hapus beberapa rintangan.	Destinasi tidak boleh dicapai; buang beberapa halangan.
+贏家樹 Winner Tree	Winner Tree	Pohon Pemenang (Winner Tree)	Pokok Pemenang (Winner Tree)
+) 走不通 → pop 堆疊回溯	) dead end → pop to backtrack	) buntu → pop untuk backtrack	) buntu → pop untuk jejak balik
+4. 倉庫揀貨機器人：老鼠走迷宮	4. Warehouse picking robot: rat in a maze	4. Robot pemetik gudang: tikus dalam labirin	4. Robot pemetik gudang: tikus dalam labirin
+kg)；新進者沿路徑只和輸家比賽	kg); newcomer only plays the losers on its path	kg); pendatang hanya melawan pecundang di jalurnya	kg); pendatang hanya lawan yang kalah di laluannya
+一筆 Product 記錄的大小	Size of one Product record	Ukuran satu record Product	Saiz satu rekod Product
+只有一個子節點 → 子節點接上來	One child → child moves up	Satu anak → anak naik	Satu anak → anak naik
+商品陣列 products[ ]	Product array products[ ]	Array produk products[ ]	Tatasusunan produk products[ ]
+有兩個子節點 → 以右子樹最小值	Two children → replace with right subtree's min	Dua anak → ganti dengan minimum subpohon kanan	Dua anak → ganti dengan minimum subpokok kanan
+次（cols × terms =	ops (cols × terms =	kali (cols × terms =	kali (cols × terms =
+河內之塔：貨箱在三個棧板之間搬移	Tower of Hanoi: boxes across three pallets	Menara Hanoi: kotak antar tiga palet	Menara Hanoi: kotak antara tiga palet
+筆（front → rear）：	items (front → rear):	item (front → rear):	item (front → rear):
+花蓮米與咖啡伴手禮產銷自動化系統	Hualien Rice & Coffee Souvenir Automation System	Sistem Otomasi Oleh-oleh Beras & Kopi Hualien	Sistem Automasi Cenderamata Beras & Kopi Hualien
+貪婪法 O(n²)（含插入排序）	Greedy O(n²) (incl. insertion sort)	Greedy O(n²) (termasuk insertion sort)	Tamak O(n²) (termasuk isihan sisipan)
+貪婪法（依每公斤價值由高到低）：	Greedy (by value per kg, high to low):	Greedy (nilai per kg, tinggi ke rendah):	Tamak (nilai sekilo, tinggi ke rendah):
+轉置後：品項 × 通路（揀貨單）	Transposed: item × channel (pick list)	Setelah transpose: barang × kanal (daftar ambil)	Selepas transpos: item × saluran (senarai pungut)
+(米價+咖啡價)*箱數-運費/車次	(RicePrice+CoffeePrice)*Boxes-Shipping/Trips	(HargaBeras+HargaKopi)*Kotak-Ongkir/Trip	(HargaBeras+HargaKopi)*Kotak-Kos/Trip
+3. 加工作業：烘豆堆疊與河內之塔	3. Processing: roasting stack & Tower of Hanoi	3. Pengolahan: stack sangrai & Menara Hanoi	3. Pemprosesan: tindanan panggang & Menara Hanoi
+Inorder 走訪 = 排序結果	Inorder traversal = sorted result	Traversal inorder = hasil terurut	Traversal inorder = hasil terisih
+→ 兩端已在同一集合，會成環，捨棄	→ both ends in same set, cycle, discard	→ kedua ujung satu himpunan, siklus, buang	→ kedua-dua hujung dalam set sama, kitaran, buang
+⑤ 分揀合併：插入排序 + 輸家樹	⑤ Sorting line: insertion sort + loser tree	⑤ Gabung sortir: insertion sort + pohon pecundang	⑤ Gabung isihan: isihan sisipan + pokok kalah
+人力不足，碾米、烘豆、包裝排不過來	Short-staffed; milling, roasting, packing pile up	Kurang tenaga; giling, sangrai, kemas menumpuk	Kurang tenaga; mengisar, memanggang, membungkus bertimbun
+合併 n 筆 O(n log k)	Merge n items O(n log k)	Gabung n item O(n log k)	Gabung n item O(n log k)
+商品種類多，排序、分揀、查詢靠人工	Many products; sorting & lookup done by hand	Banyak produk; urut & cari secara manual	Banyak produk; isih & carian secara manual
+富里、玉里稻米＋瑞穗、舞鶴咖啡與茶	Fuli & Yuli rice + Ruisui & Wuhe coffee and tea	Beras Fuli & Yuli + kopi dan teh Ruisui & Wuhe	Beras Fuli & Yuli + kopi dan teh Ruisui & Wuhe
+操作次數 = 與硬體無關的比較基準	Operation count = hardware-independent measure	Jumlah operasi = ukuran bebas perangkat keras	Bilangan operasi = ukuran bebas perkakasan
+第 0 列：沒有物品，價值都是 0	Row 0: no items, all values 0	Baris 0: tanpa barang, semua nilai 0	Baris 0: tiada item, semua nilai 0
+訂單矩陣：一般轉置 vs 快速轉置	Order matrix: simple vs fast transpose	Matriks pesanan: transpose biasa vs cepat	Matriks pesanan: transpos biasa vs pantas
+，dist 初始化為直接相連的成本	, dist starts as direct edge costs	, dist diawali biaya sisi langsung	, dist bermula dengan kos sisi terus
+Column-major（以行為主）	Column-major	Column-major (utama kolom)	Column-major (utama lajur)
+Inorder＋另一序列建唯一二元樹	Inorder + another order → unique tree	Inorder + urutan lain → pohon unik	Inorder + jujukan lain → pokok unik
+] 交換（trickle down）	] swap (trickle down)	] tukar (trickle down)	] tukar (trickle down)
+km）就能連通所有據點，比全部修復（	km) connects all sites, vs repairing everything (	km) menghubungkan semua lokasi, dibanding perbaiki semua (	km) menyambung semua lokasi, berbanding baiki semua (
+① 訂單彙整：稀疏矩陣 + 快速轉置	① Order summary: sparse matrix + fast transpose	① Rekap pesanan: matriks jarang + transpose cepat	① Ringkasan pesanan: matriks jarang + transpos pantas
+一般轉置 O(cols·terms)	Simple transpose O(cols·terms)	Transpose biasa O(cols·terms)	Transpos biasa O(cols·terms)
+佇列內容（front → rear）	Queue contents (front → rear)	Isi antrean (front → rear)	Kandungan baris gilir (front → rear)
+優化比較（同一份資料）：插入排序比較	Comparison (same data): insertion sort compares	Perbandingan (data sama): insertion sort membandingkan	Perbandingan (data sama): isihan sisipan membanding
+已合併兩個群組（小集合接到大集合下）	Groups merged (smaller under larger)	Grup digabung (kecil di bawah besar)	Kumpulan digabung (kecil di bawah besar)
+快速轉置 O(cols+terms)	Fast transpose O(cols+terms)	Transpose cepat O(cols+terms)	Transpos pantas O(cols+terms)
+最短路徑 Dijkstra（陣列版）	Shortest path Dijkstra (array)	Jalur terpendek Dijkstra (array)	Laluan terpendek Dijkstra (tatasusunan)
+通路×品項 ↔ 品項×通路（揀貨單）	Channel×item ↔ item×channel (pick list)	Kanal×barang ↔ barang×kanal (daftar ambil)	Saluran×item ↔ item×saluran (senarai pungut)
+重建成功！驗證 Postorder：	Rebuilt! Check postorder:	Berhasil dibangun ulang! Cek postorder:	Berjaya dibina semula! Semak postorder:
+📚 ds 套件（Python 手寫）	📚 ds package (hand-written Python)	📚 Paket ds (Python tulisan tangan)	📚 Pakej ds (Python tulisan sendiri)
+11. 整合展示：一鍵跑完整條產銷流程	11. Demo: run the whole supply chain in one click	11. Demo: jalankan seluruh rantai pasok sekali klik	11. Demo: jalankan seluruh rantaian bekalan sekali klik
+Inorder＋另一序列建立唯一二元樹	Inorder + another order builds a unique tree	Inorder + urutan lain membangun pohon unik	Inorder + jujukan lain membina pokok unik
+rowTerms[ ]（每行非零項數）	rowTerms[ ] (non-zeros per column)	rowTerms[ ] (non-nol per kolom)	rowTerms[ ] (bukan sifar setiap lajur)
+佇列是空的！front == rear	Queue is empty! front == rear	Antrean kosong! front == rear	Baris gilir kosong! front == rear
+佇列管理出貨順序、背包問題（動態規劃）	Shipping queue, knapsack (dynamic programming)	Antrean kirim, knapsack (pemrograman dinamis)	Baris gilir hantar, knapsack (pengaturcaraan dinamik)
+商品排序：插入排序 vs 二分插入排序	Sorting: insertion vs binary insertion sort	Pengurutan: insertion vs binary insertion sort	Isihan: sisipan vs sisipan binari
+陣列版每回合掃描全部頂點：約 n² =	Array version scans all vertices each round: ≈ n² =	Versi array memindai semua simpul tiap putaran: ≈ n² =	Versi tatasusunan imbas semua bucu setiap pusingan: ≈ n² =
+陣列空間表示法（二維 mark 陣列）	Memory layout (2D mark array)	Tata letak memori (array mark 2D)	Susun atur memori (tatasusunan mark 2D)
+；二分插入排序用二元搜尋找位置，只比較	; binary insertion uses binary search, only	; binary insertion memakai binary search, hanya	; sisipan binari guna carian binari, hanya
+🍚☕ 花蓮米與咖啡伴手禮產銷自動化系統	🍚☕ Hualien Rice & Coffee Souvenir Automation	🍚☕ Otomasi Oleh-oleh Beras & Kopi Hualien	🍚☕ Automasi Cenderamata Beras & Kopi Hualien
+8. 多據點商品合併分揀：贏家樹與輸家樹	8. Multi-site merge sorting: winner & loser trees	8. Gabung sortir multi-lokasi: pohon pemenang & pecundang	8. Gabung isihan pelbagai lokasi: pokok pemenang & kalah
+Inorder 走訪（依編號由小到大）：	Inorder traversal (IDs ascending):	Traversal inorder (ID menaik):	Traversal inorder (ID menaik):
+Kruskal（理論量 e log e）	Kruskal (theory e log e)	Kruskal (teori e log e)	Kruskal (teori e log e)
+⑦ 貨車裝載：環狀佇列 + 0/1 背包	⑦ Truck loading: circular queue + 0/1 knapsack	⑦ Muat truk: antrean melingkar + knapsack 0/1	⑦ Muatan lori: baris gilir bulat + knapsack 0/1
+各分頁標示複雜度，並用不同資料量實測驗證	Each tab shows complexity, verified by benchmarks	Tiap tab menampilkan kompleksitas, diuji dengan benchmark	Setiap tab papar kerumitan, diuji dengan penanda aras
+各通路訂購品項數 / 總箱數（列總和）：	Items / total boxes per channel (row sums):	Barang / total kotak per kanal (jumlah baris):	Item / jumlah kotak setiap saluran (jumlah baris):
+商品查詢：陣列逐筆搜尋 vs 二元搜尋樹	Lookup: linear array search vs BST	Pencarian: linear array vs BST	Carian: linear tatasusunan vs BST
+回合：每個元件選出最便宜的連出邊，共加入	: each component picks its cheapest outgoing edge, adding	: tiap komponen memilih sisi keluar termurah, menambah	: setiap komponen pilih sisi keluar termurah, menambah
+次操作（cols + terms 等級）	ops (order of cols + terms)	operasi (orde cols + terms)	operasi (tertib cols + terms)
+毫秒數 = 實際執行時間（會受電腦影響）	ms = actual runtime (depends on the computer)	ms = waktu nyata (tergantung komputer)	ms = masa sebenar (bergantung pada komputer)
+目前倉庫地圖無法到達出貨口，請先清除障礙	Exit unreachable in current map; clear obstacles first	Pintu keluar tak terjangkau; bersihkan rintangan dulu	Pintu keluar tidak boleh dicapai; buang halangan dahulu
+鄰接串列（Adjacency List）	Adjacency list	Daftar ketetanggaan (Adjacency List)	Senarai bersebelahan (Adjacency List)
+震後冷藏倉貨架倒塌，揀貨機器人不知怎麼走	Cold store racks collapsed; robot can't find its way	Rak gudang dingin roboh; robot bingung jalannya	Rak stor sejuk runtuh; robot tidak tahu jalan
+Row/Column-major 位址公式	Row/column-major address formula	Rumus alamat row/column-major	Formula alamat row/column-major
+] 小 → 往上交換（bubble up）	] smaller → swap up (bubble up)	] lebih kecil → tukar ke atas (bubble up)	] lebih kecil → tukar ke atas (bubble up)
+倉庫揀貨（老鼠走迷宮、DFS / BFS）	Warehouse picking (rat in maze, DFS / BFS)	Pengambilan gudang (tikus labirin, DFS / BFS)	Pemetikan gudang (tikus labirin, DFS / BFS)
+各據點已排序序列（run，依重量由輕到重）	Sorted runs per site (light to heavy)	Run terurut per lokasi (ringan ke berat)	Run terisih setiap lokasi (ringan ke berat)
+所有工作都已派出，請按「逐筆插入建堆」重來	All jobs dispatched; press "Insert one by one" to restart	Semua tugas terkirim; tekan "Sisip satu per satu" untuk ulang	Semua tugas dihantar; tekan "Sisip satu demi satu" untuk ulang
+編輯據點結構（觀察完滿/完全二元樹的變化）	Edit site tree (watch proper/complete change)	Edit pohon lokasi (amati proper/lengkap)	Sunting pokok lokasi (perhati proper/lengkap)
+遞迴呼叫堆疊（系統 call stack）	Recursion call stack	Call stack rekursi	Tindanan panggilan rekursi
+配送車載重最佳化（0/1 背包，動態規劃）	Van load optimisation (0/1 knapsack, DP)	Optimasi muatan van (knapsack 0/1, DP)	Pengoptimuman muatan van (knapsack 0/1, DP)
+) 較小，保留為根，把另一棵與它的右子樹合併	) is smaller, stays root; merge the other with its right subtree	) lebih kecil, tetap akar; gabung yang lain dengan subpohon kanannya	) lebih kecil, kekal akar; gabung yang lain dengan subpokok kanannya
+已匯出 souvenir-data.json	Exported souvenir-data.json	Diekspor souvenir-data.json	Dieksport souvenir-data.json
+插入排序、選擇樹（贏家/輸家樹）、二元搜尋樹	Insertion sort, selection trees, BST	Insertion sort, pohon seleksi, BST	Isihan sisipan, pokok pilihan, BST
+旅行團、網購、企業禮贈訂單分散，難以彙整揀貨	Tour, online and corporate orders are scattered	Pesanan tur, online, korporat tersebar, sulit direkap	Pesanan pelancong, dalam talian, korporat berselerak
+最短路徑 Dijkstra（Heap 優化）	Shortest path Dijkstra (heap)	Jalur terpendek Dijkstra (heap)	Laluan terpendek Dijkstra (heap)
+物品 = 佇列中的批次（佇列空時用全部批次）	Items = queued batches (all batches if empty)	Barang = batch di antrean (semua jika kosong)	Item = kelompok dalam baris gilir (semua jika kosong)
+生產排程：陣列找最小 vs Min Heap	Scheduling: array min-scan vs Min Heap	Penjadwalan: cari min array vs Min Heap	Penjadualan: imbas min tatasusunan vs Min Heap
+訂單稀疏矩陣（三元組、快速轉置）、據點管理樹	Sparse order matrix (triples, fast transpose), site tree	Matriks pesanan jarang (triple, transpose cepat), pohon lokasi	Matriks pesanan jarang (triple, transpos pantas), pokok lokasi
+3 箱貨以河內塔方式從碾米廠棧板搬到貨車棧板：	Move 3 boxes from mill pallet to truck pallet (Hanoi):	Pindahkan 3 kotak dari palet gilingan ke palet truk (Hanoi):	Alih 3 kotak dari palet kilang ke palet lori (Hanoi):
+Heap 版用 Min Heap 取最近頂點：	Heap version takes the nearest vertex from a Min Heap:	Versi heap mengambil simpul terdekat dari Min Heap:	Versi heap ambil bucu terdekat dari Min Heap:
+startingPos[ ]（下一個放置位置）	startingPos[ ] (next slot)	startingPos[ ] (posisi berikutnya)	startingPos[ ] (kedudukan seterusnya)
+出貨佇列（環狀佇列，容量 8，最多存 7 筆）	Shipping queue (circular, size 8, holds 7)	Antrean kirim (melingkar, kapasitas 8, maks 7)	Baris gilir hantar (bulat, saiz 8, maks 7)
+原始矩陣 A：通路 × 品項（點格子可改箱數）	Matrix A: channel × item (click a cell to edit)	Matriks A: kanal × barang (klik sel untuk ubah)	Matriks A: saluran × item (klik sel untuk ubah)
+12. 時間複雜度實測：原始方法 vs 優化方法	12. Complexity benchmark: basic vs optimised	12. Uji kompleksitas: metode dasar vs optimal	12. Ujian kerumitan: kaedah asas vs optimum
+9. 出貨裝載：出貨佇列與配送車載重（背包問題）	9. Shipping: queue & van loading (knapsack)	9. Pengiriman: antrean & muatan van (knapsack)	9. Penghantaran: baris gilir & muatan van (knapsack)
+Heap / Leftist Tree 優先佇列	Heap / leftist tree priority queues	Antrean prioritas Heap / Leftist Tree	Baris gilir keutamaan Heap / Leftist Tree
+→ 合併完成，只沿著最右路徑走，O(log n)	→ merged along the rightmost path only, O(log n)	→ digabung hanya lewat jalur paling kanan, O(log n)	→ digabung hanya melalui laluan paling kanan, O(log n)
+插入排序 最差/平均 O(n²)、最佳 O(n)	Insertion sort worst/avg O(n²), best O(n)	Insertion sort terburuk/rata O(n²), terbaik O(n)	Isihan sisipan terburuk/purata O(n²), terbaik O(n)
+products[i] 的位址 = α + i ×	address of products[i] = α + i ×	alamat products[i] = α + i ×	alamat products[i] = α + i ×
+④ 倉庫揀貨：老鼠走迷宮（堆疊）/ BFS（佇列）	④ Picking: rat in maze (stack) / BFS (queue)	④ Ambil barang: tikus labirin (stack) / BFS (antrean)	④ Pemetikan: tikus labirin (tindanan) / BFS (baris gilir)
+修路計畫：Kruskal vs Prim（稀疏圖）	Road repair: Kruskal vs Prim (sparse graph)	Perbaikan jalan: Kruskal vs Prim (graf jarang)	Pembaikan jalan: Kruskal vs Prim (graf jarang)
+建立贏家樹：每個內部節點記錄比賽勝者（重量較輕者）	Winner tree: each internal node stores the winner (lighter)	Pohon pemenang: tiap simpul internal menyimpan pemenang (lebih ringan)	Pokok pemenang: setiap nod dalaman simpan pemenang (lebih ringan)
+次）。資料量越大差距越明顯，見「時間複雜度實測」。	). The gap grows with data size; see "Benchmark".	). Selisih makin besar dengan data; lihat "Uji kompleksitas".	). Jurang bertambah dengan saiz data; lihat "Ujian kerumitan".
+Pre/In/Post/Level order 追蹤	Pre/In/Post/Level order trace	Jejak Pre/In/Post/Level order	Jejak Pre/In/Post/Level order
+✔ 全部流程完成！今天的訂單從產地到門市都安排好了。	✔ All done! Today's orders are planned from farm to shop.	✔ Selesai! Pesanan hari ini sudah diatur dari kebun ke toko.	✔ Selesai! Pesanan hari ini diatur dari ladang ke kedai.
+一、問題介紹：伴手禮產銷面臨的問題 → 本系統的解法	1. Problems in the souvenir supply chain → our solutions	1. Masalah rantai pasok oleh-oleh → solusi sistem	1. Masalah rantaian bekalan cenderamata → penyelesaian sistem
+佇列已滿！(rear+1) % 8 == front	Queue full! (rear+1) % 8 == front	Antrean penuh! (rear+1) % 8 == front	Baris gilir penuh! (rear+1) % 8 == front
+已載入上次的產銷資料（可按「全部重設」恢復原始資料）	Loaded your last data (press "Reset all" to restore defaults)	Data terakhir dimuat (tekan "Reset semua" untuk data awal)	Data terakhir dimuatkan (tekan "Tetap semula semua" untuk data asal)
+按「合併」觀察 Leftist Tree 的合併過程	Press "Merge" to watch the leftist tree merge	Tekan "Gabung" untuk melihat penggabungan Leftist Tree	Tekan "Gabung" untuk melihat penggabungan Leftist Tree
+據點分組、Kruskal / Sollin 判斷成環	Site groups, cycle checks in Kruskal / Sollin	Grup lokasi, cek siklus Kruskal / Sollin	Kumpulan lokasi, semakan kitaran Kruskal / Sollin
+河內塔 T(n)=2T(n−1)+1 → O(2ⁿ)	Hanoi T(n)=2T(n−1)+1 → O(2ⁿ)	Hanoi T(n)=2T(n−1)+1 → O(2ⁿ)	Hanoi T(n)=2T(n−1)+1 → O(2ⁿ)
+陣列空間表示法 (Row/Column-major)	Memory layout (row/column-major)	Tata letak memori (row/column-major)	Susun atur memori (row/column-major)
+DFS 用遞迴（系統堆疊）一路往下走，走不下去才回頭。	DFS recurses (system stack) as deep as possible, then backs up.	DFS rekursif (stack sistem) sedalam mungkin, lalu mundur.	DFS rekursif (tindanan sistem) sedalam mungkin, kemudian berundur.
+Prim：從起點開始，每次加入「離目前樹最近」的頂點。	Prim: from the start, add the vertex nearest the tree each time.	Prim: dari awal, tambahkan simpul terdekat ke pohon tiap kali.	Prim: dari mula, tambah bucu terdekat ke pokok setiap kali.
+配送路線：Dijkstra 陣列版 vs Heap 版	Delivery routes: Dijkstra array vs heap	Rute kirim: Dijkstra array vs heap	Laluan hantar: Dijkstra tatasusunan vs heap
+搜尋/插入/刪除 平均 O(log n)、最差 O(n)	Search/insert/delete avg O(log n), worst O(n)	Cari/sisip/hapus rata O(log n), terburuk O(n)	Cari/sisip/padam purata O(log n), terburuk O(n)
+版面、樣式；處理按鈕、表格、SVG 繪圖與逐步播放動畫。	Layout and style; buttons, tables, SVG drawings and step animations.	Tata letak dan gaya; tombol, tabel, gambar SVG dan animasi langkah.	Susun atur dan gaya; butang, jadual, lukisan SVG dan animasi langkah.
+用 Inorder ＋ 另一種走訪序列，重建唯一的二元樹	Rebuild the unique binary tree from inorder + another order	Bangun ulang pohon biner unik dari inorder + urutan lain	Bina semula pokok binari unik dari inorder + jujukan lain
+花蓮米與咖啡伴手禮產銷自動化系統｜東部產業自動化期末專題	Hualien Rice & Coffee Souvenir Automation | Data Structures Final Project	Otomasi Oleh-oleh Beras & Kopi Hualien | Proyek Akhir Struktur Data	Automasi Cenderamata Beras & Kopi Hualien | Projek Akhir Struktur Data
+⑨ 修路計畫：最小成本生成樹 + Disjoint Set	⑨ Road repair: minimum spanning tree + disjoint set	⑨ Perbaikan jalan: pohon rentang minimum + disjoint set	⑨ Pembaikan jalan: pokok rentang minimum + disjoint set
+從 dp[n][W] 往回追：值和上一列不同 → 這批有選	Trace back from dp[n][W]: differs from row above → batch chosen	Telusuri dari dp[n][W]: beda dari baris atas → batch dipilih	Jejak balik dari dp[n][W]: berbeza dari baris atas → kelompok dipilih
+算式表示式：利潤計算式 → 運算式樹 → 前序/中序/後序	Expressions: profit formula → expression tree → prefix/infix/postfix	Ekspresi: rumus laba → pohon ekspresi → prefix/infix/postfix	Ungkapan: formula untung → pokok ungkapan → prefix/infix/postfix
+表格中的數字 = 該元素在記憶體中的順序（offset）。	Numbers in the table = element's position in memory (offset).	Angka di tabel = posisi elemen di memori (offset).	Nombor dalam jadual = kedudukan elemen dalam memori (offset).
+🖥 前端（HTML / CSS / JavaScript）	🖥 Front end (HTML / CSS / JavaScript)	🖥 Front end (HTML / CSS / JavaScript)	🖥 Bahagian hadapan (HTML / CSS / JavaScript)
+parent[i] < 0 代表 i 是根，絕對值是群組大小	parent[i] < 0 means i is a root; |value| = group size	parent[i] < 0 berarti i akar; |nilai| = ukuran grup	parent[i] < 0 bermaksud i ialah akar; |nilai| = saiz kumpulan
+③ 生產排程：Min Heap / Leftist Tree	③ Scheduling: Min Heap / leftist tree	③ Penjadwalan: Min Heap / Leftist Tree	③ Penjadualan: Min Heap / Leftist Tree
+建立輸家樹：內部節點記錄「輸家」，loser[0] 是總冠軍	Loser tree: internal nodes store losers; loser[0] is the champion	Pohon pecundang: simpul internal menyimpan pecundang; loser[0] juara	Pokok kalah: nod dalaman simpan yang kalah; loser[0] juara
+② 正在載入我們手寫的 Python 資料結構（ds 套件）…	② Loading our hand-written Python data structures (ds package)…	② Memuat struktur data Python buatan kami (paket ds)…	② Memuatkan struktur data Python tulisan kami (pakej ds)…
+最短路徑、Kruskal/Prim/Sollin、DFS/BFS	Shortest path, Kruskal/Prim/Sollin, DFS/BFS	Jalur terpendek, Kruskal/Prim/Sollin, DFS/BFS	Laluan terpendek, Kruskal/Prim/Sollin, DFS/BFS
+橘線 = 原始方法，綠線 = 優化方法。滑鼠移到點上可以看數值。	Orange = basic method, green = optimised. Hover points to see values.	Oranye = metode dasar, hijau = optimal. Arahkan mouse ke titik untuk nilai.	Oren = kaedah asas, hijau = optimum. Halakan tetikus ke titik untuk nilai.
+10. 產銷配送路網：最短路徑、最小成本生成樹、DFS / BFS	10. Delivery network: shortest path, MST, DFS / BFS	10. Jaringan kirim: jalur terpendek, MST, DFS / BFS	10. Rangkaian hantar: laluan terpendek, MST, DFS / BFS
+<br>請重新整理頁面；建議使用最新版 Chrome 或 Edge。	<br>Please reload; latest Chrome or Edge recommended.	<br>Muat ulang halaman; disarankan Chrome atau Edge terbaru.	<br>Sila muat semula; disyorkan Chrome atau Edge terkini.
+二、改善方案：計畫書 25 項觀念與系統功能對照（點選可跳到該分頁）	2. Solution: 25 concepts from the proposal mapped to features (click to jump)	2. Solusi: 25 konsep proposal dipetakan ke fitur (klik untuk lompat)	2. Penyelesaian: 25 konsep cadangan dipadankan ke ciri (klik untuk lompat)
+二維陣列 sales[據點 m][天 n]（每天的出貨箱數，int）	2D array sales[site m][day n] (boxes shipped per day, int)	Array 2D sales[lokasi m][hari n] (kotak terkirim per hari, int)	Tatasusunan 2D sales[lokasi m][hari n] (kotak dihantar sehari, int)
+依相反順序 push 7 個步驟，讓「預熱烘豆機」在最上面（top）	Push 7 steps in reverse so "Preheat roaster" is on top	Push 7 langkah terbalik agar "Panaskan roaster" di atas (top)	Push 7 langkah terbalik supaya "Panaskan pemanggang" di atas (top)
+加工組與包裝組以 Leftist Tree 合併，合併後最緊急工作：	Processing & packing teams merged via leftist tree; most urgent job:	Tim olah & kemas digabung via Leftist Tree; tugas paling mendesak:	Pasukan proses & bungkus digabung via Leftist Tree; tugas paling mendesak:
+<span class="h">按「開始一鍵自動化」執行。</span>	<span class="h">Press "Start one-click automation".</span>	<span class="h">Tekan "Mulai otomasi sekali klik".</span>	<span class="h">Tekan "Mula automasi sekali klik".</span>
+Disjoint Set：把據點合併成配送群組（加權合併 + 路徑壓縮）	Disjoint set: group sites for delivery (union by size + path compression)	Disjoint set: kelompokkan lokasi (union by size + kompresi jalur)	Disjoint set: kumpulkan lokasi (union by size + mampatan laluan)
+7. 生產排程：優先佇列（Min Heap 與 Leftist Tree）	7. Scheduling: priority queues (Min Heap & leftist tree)	7. Penjadwalan: antrean prioritas (Min Heap & Leftist Tree)	7. Penjadualan: baris gilir keutamaan (Min Heap & Leftist Tree)
+系統架構：Python 負責計算，HTML／JavaScript 負責畫面	Architecture: Python computes, HTML/JavaScript draws	Arsitektur: Python menghitung, HTML/JavaScript menampilkan	Seni bina: Python mengira, HTML/JavaScript memapar
+⑧ 配送路線：Dijkstra 最短路徑（Heap 優化版，從物流中心出發）	⑧ Delivery route: Dijkstra shortest path (heap, from the hub)	⑧ Rute kirim: Dijkstra jalur terpendek (heap, dari hub)	⑧ Laluan hantar: Dijkstra laluan terpendek (heap, dari hab)
+紅色虛線 = 中斷道路（到「配送路網」點道路可切換）。圓圈大小 = 月產值。	Red dashes = cut roads (toggle on "Network" tab). Circle size = monthly output.	Garis putus merah = jalan putus (ubah di tab "Jaringan"). Ukuran lingkaran = produksi bulanan.	Garis putus merah = jalan terputus (tukar di tab "Rangkaian"). Saiz bulatan = output bulanan.
+先算每一行有幾個非零項 rowTerms，再算出起始位置 startingPos	Count non-zeros per column (rowTerms), then start positions (startingPos)	Hitung non-nol per kolom (rowTerms), lalu posisi awal (startingPos)	Kira bukan sifar setiap lajur (rowTerms), kemudian kedudukan mula (startingPos)
+加工作業堆疊、河內塔貨箱搬移、生產排程（Heap / Leftist Tree）	Processing stack, Hanoi box moves, scheduling (Heap / leftist tree)	Stack pengolahan, pindah kotak Hanoi, penjadwalan (Heap / Leftist Tree)	Tindanan proses, alih kotak Hanoi, penjadualan (Heap / Leftist Tree)
+你在其他分頁修改的資料（新增商品、改訂單、封閉道路、改倉庫地圖等）都會反映在這裡。	Changes you make on other tabs (new products, orders, closed roads, warehouse map…) show up here.	Perubahan di tab lain (produk baru, pesanan, jalan ditutup, peta gudang…) tampil di sini.	Perubahan di tab lain (produk baru, pesanan, jalan ditutup, peta gudang…) dipaparkan di sini.
+只有前序＋後序無法唯一決定一棵二元樹，必須有中序來切分左右子樹。用空白或逗號分隔節點。	Preorder + postorder alone can't fix a unique tree; inorder is needed to split subtrees. Separate nodes with commas.	Preorder + postorder saja tidak cukup; inorder diperlukan untuk membagi subpohon. Pisahkan simpul dengan koma.	Preorder + postorder sahaja tidak cukup; inorder diperlukan untuk membahagi subpokok. Pisahkan nod dengan koma.
+Leftist Tree：兩組工作合併（節點右上紫色數字 = shortest 值 s）	Leftist tree: merging two teams (purple number = shortest value s)	Leftist Tree: gabung dua tim (angka ungu = nilai shortest s)	Leftist Tree: gabung dua pasukan (nombor ungu = nilai shortest s)
+n×n 矩陣、每列約 3 個非零項。一般轉置每一行都要掃過全部非零項；快速轉置只掃兩遍。	n×n matrix, ~3 non-zeros per row. Simple transpose rescans all terms per column; fast transpose scans twice.	Matriks n×n, ~3 non-nol per baris. Transpose biasa memindai semua per kolom; transpose cepat cukup dua kali.	Matriks n×n, ~3 bukan sifar setiap baris. Transpos biasa imbas semua setiap lajur; transpos pantas dua kali sahaja.
+富里・玉里稻米 × 瑞穗・舞鶴咖啡與茶 → 伴手禮店｜資料結構期末專題（東部產業自動化）	Fuli/Yuli rice × Ruisui/Wuhe coffee & tea → souvenir shop | Data Structures final project	Beras Fuli/Yuli × kopi & teh Ruisui/Wuhe → toko oleh-oleh | Proyek akhir Struktur Data	Beras Fuli/Yuli × kopi & teh Ruisui/Wuhe → kedai cenderamata | Projek akhir Struktur Data
+用堆疊把中序轉成後序（運算子優先權：* / 高於 + −），再用堆疊把後序建成運算式樹。	A stack converts infix to postfix (* / before + −); another stack builds the expression tree.	Stack mengubah infix ke postfix (* / sebelum + −); stack lain membangun pohon ekspresi.	Tindanan menukar infix ke postfix (* / sebelum + −); tindanan lain membina pokok ungkapan.
+陣列表示（索引從 1 開始，parent = i/2，child = 2i, 2i+1）	Array form (1-based, parent = i/2, child = 2i, 2i+1)	Bentuk array (mulai 1, parent = i/2, child = 2i, 2i+1)	Bentuk tatasusunan (mula 1, parent = i/2, child = 2i, 2i+1)
+規則：一次只能搬一箱；重的貨箱不能疊在輕的上面。數字越大代表越重。中間的暫存棧板當中繼站。	Rules: one box at a time; never a heavier box on a lighter one. Bigger number = heavier. Middle pallet is the buffer.	Aturan: satu kotak sekali; kotak berat tak boleh di atas yang ringan. Angka besar = lebih berat. Palet tengah jadi transit.	Peraturan: satu kotak sekali; kotak berat tidak boleh atas yang ringan. Nombor besar = lebih berat. Palet tengah sebagai transit.
+① 正在載入瀏覽器裡的 Python（Pyodide，第一次約 5～20 秒，之後會快很多）…	① Loading Python in the browser (Pyodide; first time 5–20 s, faster later)…	① Memuat Python di browser (Pyodide; pertama 5–20 dtk, berikutnya lebih cepat)…	① Memuatkan Python dalam pelayar (Pyodide; kali pertama 5–20 s, seterusnya lebih pantas)…
+把 n 項工作依優先度全部派出。陣列每次都要掃描全部找最小；Heap 每次只要沿一條路徑調整。	Dispatch all n jobs by priority. The array scans everything for the min; the heap adjusts one path.	Kirim semua n tugas sesuai prioritas. Array memindai semua untuk min; heap cukup menyesuaikan satu jalur.	Hantar semua n tugas ikut keutamaan. Tatasusunan imbas semua untuk min; heap hanya laraskan satu laluan.
+。堆疊法找到的是「一條」可行路徑，不保證最短；BFS 一層一層往外擴張，第一次碰到終點就是最短。	. The stack finds "a" path, not necessarily shortest; BFS expands level by level, so its first hit is shortest.	. Stack menemukan "sebuah" jalur, belum tentu terpendek; BFS meluas per tingkat, jadi temuan pertama terpendek.	. Tindanan menemui "satu" laluan, tidak semestinya terpendek; BFS berkembang aras demi aras, jadi temuan pertama terpendek.
+⚠ 這個版本要用網址開啟（GitHub Pages），不能直接雙擊 index.html。<br>	⚠ Open this version via its URL (GitHub Pages), not by double-clicking index.html.<br>	⚠ Buka versi ini lewat URL (GitHub Pages), bukan klik ganda index.html.<br>	⚠ Buka versi ini melalui URL (GitHub Pages), bukan klik dua kali index.html.<br>
+Sollin：每回合每個元件（樹）同時選出自己最便宜的連出邊，元件數至少減半。紫色是本回合挑中的邊。	Sollin: each round every component picks its cheapest outgoing edge; components at least halve. Purple = this round's edges.	Sollin: tiap putaran setiap komponen memilih sisi keluar termurah; komponen minimal berkurang separuh. Ungu = sisi putaran ini.	Sollin: setiap pusingan setiap komponen pilih sisi keluar termurah; komponen sekurang-kurangnya separuh. Ungu = sisi pusingan ini.
+隨機產生連通的稀疏路網（e ≈ 3n）。兩種版本算出的最短距離完全相同，但邊少時 Heap 版快很多。	Random connected sparse network (e ≈ 3n). Both give identical distances, but the heap version is much faster with few edges.	Jaringan jarang acak terhubung (e ≈ 3n). Jarak sama persis, tetapi versi heap jauh lebih cepat saat sisi sedikit.	Rangkaian jarang rawak bersambung (e ≈ 3n). Jarak sama, tetapi versi heap jauh lebih pantas bila sisi sedikit.
+每個 n 隨機查詢 200 次取平均。資料量變 4 倍，逐筆搜尋也變 4 倍，BST 只多比較約 2 次。	200 random lookups per n, averaged. 4× data → linear search 4×, BST only ~2 more comparisons.	200 pencarian acak per n, dirata-rata. Data 4× → linear 4×, BST hanya ~2 perbandingan lagi.	200 carian rawak setiap n, dipuratakan. Data 4× → linear 4×, BST hanya ~2 perbandingan lagi.
+所有資料結構與演算法都用 Python 手寫，透過 Pyodide 直接在瀏覽器裡執行，不需要安裝任何東西。	All data structures and algorithms are hand-written in Python and run in the browser via Pyodide; nothing to install.	Semua struktur data dan algoritma ditulis tangan dalam Python dan berjalan di browser via Pyodide; tanpa instalasi.	Semua struktur data dan algoritma ditulis sendiri dalam Python dan berjalan dalam pelayar via Pyodide; tiada pemasangan.
+組員分別來自米鄉和咖啡產地，所以我們想看看：花蓮怎麼用資料結構，把同樣的農產品從產地一路做成伴手禮送到客人手上。	Our team comes from a rice region and a coffee region, so we asked: how can Hualien use data structures to turn the same crops into souvenirs and get them to customers?	Tim kami berasal dari daerah beras dan daerah kopi, jadi kami ingin tahu: bagaimana Hualien memakai struktur data untuk mengolah hasil tani yang sama jadi oleh-oleh sampai ke pelanggan?	Pasukan kami dari kawasan padi dan kawasan kopi, jadi kami ingin tahu: bagaimana Hualien guna struktur data untuk menjadikan hasil tani yang sama cenderamata sehingga ke pelanggan?
+最短路徑 Dijkstra、最小成本生成樹 Kruskal / Prim / Sollin、Disjoint Set	Dijkstra shortest path, MST Kruskal / Prim / Sollin, disjoint set	Jalur terpendek Dijkstra, MST Kruskal / Prim / Sollin, disjoint set	Laluan terpendek Dijkstra, MST Kruskal / Prim / Sollin, disjoint set
+條邊，兩者差不多；頂點變多、邊相對少（稀疏）時 Heap 版 O((n+e) log e) 會快很多，見「時間複雜度實測」。	edges, so both are similar; with more vertices and few edges (sparse) the heap version O((n+e) log e) is much faster, see "Benchmark".	sisi, jadi keduanya mirip; dengan banyak simpul dan sedikit sisi (jarang) versi heap O((n+e) log e) jauh lebih cepat, lihat "Uji kompleksitas".	sisi, jadi kedua-duanya serupa; dengan banyak bucu dan sedikit sisi (jarang) versi heap O((n+e) log e) jauh lebih pantas, lihat "Ujian kerumitan".
+兩者總成本相同。稀疏圖（邊少）時 Kruskal 較有利；稠密圖（邊接近 n²）時 Prim 較有利。此圖的操作量為理論估計。	Same total cost. Kruskal suits sparse graphs; Prim suits dense ones (edges near n²). Operation counts here are theoretical.	Total biaya sama. Kruskal cocok untuk graf jarang; Prim untuk graf padat (sisi mendekati n²). Jumlah operasi di sini teoretis.	Jumlah kos sama. Kruskal sesuai untuk graf jarang; Prim untuk graf padat (sisi hampir n²). Bilangan operasi di sini teori.
+二分插入排序用二元搜尋找插入位置，比較次數從 O(n²) 降到 O(n log n)；但元素仍需逐一搬移，所以整體還是 O(n²)。	Binary insertion sort finds the slot by binary search, cutting comparisons from O(n²) to O(n log n); elements still shift one by one, so overall O(n²).	Binary insertion sort mencari posisi dengan binary search, perbandingan turun dari O(n²) ke O(n log n); elemen tetap digeser satu per satu, jadi total O(n²).	Isihan sisipan binari cari kedudukan dengan carian binari, perbandingan turun dari O(n²) ke O(n log n); elemen masih dianjak satu demi satu, jadi keseluruhan O(n²).
+Kruskal：邊放進 Min Heap，每次取最小的邊；用 Disjoint Set 的 find 判斷兩端是否已連通（會成環就丟掉）。	Kruskal: edges go in a Min Heap, take the smallest each time; disjoint-set find checks if the ends are connected (cycle → drop).	Kruskal: sisi masuk Min Heap, ambil terkecil tiap kali; find disjoint set mengecek apakah ujungnya terhubung (siklus → buang).	Kruskal: sisi masuk Min Heap, ambil terkecil setiap kali; find disjoint set semak sama ada hujung bersambung (kitaran → buang).
+整個系統是靜態網站，放在 GitHub Pages 就能用網址打開，不需要安裝。左下角會顯示最近一次呼叫的 Python 函式與計算時間。	The system is a static site on GitHub Pages: just open the URL. Bottom-left shows the last Python function called and its time.	Sistem ini situs statis di GitHub Pages: cukup buka URL. Kiri bawah menampilkan fungsi Python terakhir dan waktunya.	Sistem ini laman statik di GitHub Pages: buka URL sahaja. Kiri bawah memaparkan fungsi Python terakhir dan masanya.
+Pyodide 是編譯成 WebAssembly 的 Python，讓 Python 直接在瀏覽器執行；bridge.py 接收前端的呼叫。	Pyodide is Python compiled to WebAssembly, running Python in the browser; bridge.py receives calls from the front end.	Pyodide adalah Python yang dikompilasi ke WebAssembly agar berjalan di browser; bridge.py menerima panggilan dari front end.	Pyodide ialah Python yang dikompil ke WebAssembly supaya berjalan dalam pelayar; bridge.py menerima panggilan dari bahagian hadapan.
+插入排序：把 a[i] 取出，和左邊已排好的元素由右往左比較，比它大的往右移一格，再把 a[i] 放進空位。資料量小（每次十幾批）且幾乎已排序時很有效率，而且是穩定排序。	Insertion sort: take a[i], compare right-to-left with the sorted part, shift larger ones right, drop a[i] in the gap. Efficient for small, nearly sorted data, and stable.	Insertion sort: ambil a[i], bandingkan dari kanan ke kiri dengan bagian terurut, geser yang lebih besar ke kanan, taruh a[i] di celah. Efisien untuk data kecil yang hampir terurut, dan stabil.	Isihan sisipan: ambil a[i], banding dari kanan ke kiri dengan bahagian terisih, anjak yang lebih besar ke kanan, letak a[i] di ruang kosong. Cekap untuk data kecil yang hampir terisih, dan stabil.
+structures、sorting、matrix、recursion、trees、selection、knapsack、graph、benchmark；共用資料在 data.py。	structures, sorting, matrix, recursion, trees, selection, knapsack, graph, benchmark; shared data in data.py.	structures, sorting, matrix, recursion, trees, selection, knapsack, graph, benchmark; data bersama di data.py.	structures, sorting, matrix, recursion, trees, selection, knapsack, graph, benchmark; data dikongsi dalam data.py.
+陣列實作：data[0..top]，push 時 top+1，pop 時 top−1，都是 O(1)。容量用完時把陣列加倍（初始容量 4）。迷宮導航的回溯也用同一個 Stack 類別。	Array implementation: data[0..top]; push does top+1, pop top−1, both O(1). The array doubles when full (initial capacity 4). Maze backtracking uses the same Stack class.	Implementasi array: data[0..top]; push top+1, pop top−1, keduanya O(1). Array digandakan saat penuh (kapasitas awal 4). Backtrack labirin memakai kelas Stack yang sama.	Pelaksanaan tatasusunan: data[0..top]; push top+1, pop top−1, kedua-duanya O(1). Tatasusunan digandakan bila penuh (kapasiti awal 4). Jejak balik labirin guna kelas Stack yang sama.
+遞迴式：dp[i][w] = max( dp[i−1][w], dp[i−1][w − wᵢ] + vᵢ )。表格欄位以 10 kg 為一單位。黃色格子是回溯路徑，綠色列是被選中的批次。	Recurrence: dp[i][w] = max( dp[i−1][w], dp[i−1][w − wᵢ] + vᵢ ). Columns are 10 kg units. Yellow = traceback path, green rows = chosen batches.	Rekurens: dp[i][w] = max( dp[i−1][w], dp[i−1][w − wᵢ] + vᵢ ). Kolom per 10 kg. Kuning = jalur telusur balik, baris hijau = batch terpilih.	Rekurens: dp[i][w] = max( dp[i−1][w], dp[i−1][w − wᵢ] + vᵢ ). Lajur setiap 10 kg. Kuning = laluan jejak balik, baris hijau = kelompok dipilih.
+在自己電腦測試：在這個資料夾打開終端機，輸入 <code>python -m http.server</code>，再開 <code>http://localhost:8000</code>。	To test locally: open a terminal in this folder, run <code>python -m http.server</code>, then open <code>http://localhost:8000</code>.	Untuk uji lokal: buka terminal di folder ini, jalankan <code>python -m http.server</code>, lalu buka <code>http://localhost:8000</code>.	Untuk uji tempatan: buka terminal dalam folder ini, jalankan <code>python -m http.server</code>, kemudian buka <code>http://localhost:8000</code>.

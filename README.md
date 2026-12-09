@@ -20,6 +20,8 @@ index.html ─ js/boot.js ─ ① 載入 Pyodide（vendor/pyodide/）
 | `js/boot.js` | 啟動流程與載入畫面 |
 | `js/api.js` | 把 `DS.xxx()` 轉成對 Python 的呼叫 |
 | `js/ui/` | 畫面（表格、SVG 繪圖、逐步播放） |
+| `js/i18n.js`、`js/i18n-data.js` | 多語言：右上角可切換 繁體中文 / English / Bahasa Indonesia / Bahasa Melayu（選擇會記在瀏覽器） |
+| `i18n/*.tsv` | 翻譯表（中文 ⇥ 英文 ⇥ 印尼文 ⇥ 馬來文）；改完執行 `python i18n/build.py js/i18n-data.js` 重新產生字典 |
 | `vendor/pyodide/` | Pyodide 314.0.8（MPL-2.0 授權），放在專案裡就不依賴外部 CDN |
 
 ## 放上 GitHub Pages（第一次約 5 分鐘）

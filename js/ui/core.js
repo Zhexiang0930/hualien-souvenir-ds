@@ -199,7 +199,12 @@ UI.drawTree = function (svg, root, opts) {
   UI.clear(svg);
   const pos = new Map(); let idx = 0, maxD = 0;
   (function walk(n, d) { if (!n) return; walk(n.left, d + 1); pos.set(n, { x: idx++, d: d }); if (d > maxD) maxD = d; walk(n.right, d + 1); })(root, 0);
-  const nw = opts.nodeW || 64, gap = opts.gapX || 72, gy = opts.gapY || 66;
+  let nw = opts.nodeW || 64, gap = opts.gapX || 72; const gy = opts.gapY || 66;
+  if (window.I18N && I18N.lang !== 'zh') {   // 其他語言的名稱較長：依翻譯後的字數加寬節點
+    let mx = 0;
+    pos.forEach((p, n) => (opts.label ? opts.label(n) : [n.label]).forEach(s => { const L = String(I18N.t(s == null ? '' : s)).length; if (L > mx) mx = L; }));
+    nw = Math.max(nw, Math.min(124, mx * 6.6 + 12)); gap = Math.max(gap, nw + 8);
+  }
   const W = Math.max(opts.minW || 400, idx * gap + 40), H = (maxD + 1) * gy + 30;
   svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
   if (!root) { UI.s('text', { x: 20, y: 30, text: '（空樹）', fill: '#888' }, svg); return; }

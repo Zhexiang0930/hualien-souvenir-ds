@@ -164,11 +164,13 @@ UI.register({
   },
   fillSeq() {
     const t = Store.zoneTree, k = this.kind.value;
-    this.inIn.value = DS.inorder(t, []).map(x => x.label).join(' ');
-    this.otherIn.value = (k === 'pre' ? DS.preorder(t, []) : k === 'post' ? DS.postorder(t, []) : DS.levelorder(t)).map(x => x.label).join(' ');
+    const lb = x => (window.I18N ? I18N.t(x.label) : x.label);   // 切換語言時，節點名稱也要翻譯
+    const sep = window.I18N && I18N.lang !== 'zh' ? ', ' : ' ';     // 英文名稱含空白，改用逗號分隔
+    this.inIn.value = DS.inorder(t, []).map(lb).join(sep);
+    this.otherIn.value = (k === 'pre' ? DS.preorder(t, []) : k === 'post' ? DS.postorder(t, []) : DS.levelorder(t)).map(lb).join(sep);
   },
   rebuild() {
-    const sp = s => s.split(/[\s,，]+/).filter(x => x);
+    const sp = s => (/[,，]/.test(s) ? s.split(/\s*[,，]\s*/) : s.split(/\s+/)).map(x => x.trim()).filter(x => x);  // 有逗號就用逗號分隔，否則用空白
     try {
       const ino = sp(this.inIn.value), o = sp(this.otherIn.value), k = this.kind.value;
       const t = k === 'pre' ? DS.buildInPre(ino, o) : k === 'post' ? DS.buildInPost(ino, o) : DS.buildInLevel(ino, o);

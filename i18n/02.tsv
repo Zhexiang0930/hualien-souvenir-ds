@@ -1,0 +1,290 @@
+壽豐烘豆坊	Shoufeng Roastery	Sangrai Shoufeng	Panggang Shoufeng
+完全二元樹	Complete binary tree	Pohon biner lengkap	Pokok binari lengkap
+富里冷藏倉	Fuli Cold Store	Gudang Dingin Fuli	Stor Sejuk Fuli
+尚未拜訪：	Not visited:	Belum dikunjungi:	Belum dilawati:
+已排序批次	Sorted batches	Batch terurut	Kelompok terisih
+從入口 (	Start at entrance (	Mulai dari pintu masuk (	Mula dari pintu masuk (
+批次＼載重	Batch \ Capacity	Batch \ Kapasitas	Kelompok \ Muatan
+找不到商品	Product not found:	Produk tidak ditemukan:	Produk tidak dijumpai:
+拜訪順序：	Visit order:	Urutan kunjungan:	Urutan lawatan:
+括號不成對	Unbalanced parentheses	Tanda kurung tidak seimbang	Kurungan tidak seimbang
+挑除瑕疵豆	Pick out defects	Sortir biji cacat	Buang biji rosak
+掛耳包分裝	Pack drip bags	Kemas kopi drip	Bungkus kopi drip
+插入到位置	at position	ke posisi	ke kedudukan
+據點樹走訪	Site tree traversal	Penelusuran pohon lokasi	Penjelajahan pokok lokasi
+據點管理樹	Site Tree	Pohon Lokasi	Pokok Lokasi
+整個陣列共	Whole array:	Seluruh array:	Seluruh tatasusunan:
+整合與分析	Integration & Analysis	Integrasi & Analisis	Integrasi & Analisis
+時間複雜度	Time complexity	Kompleksitas waktu	Kerumitan masa
+時間複雜性	Time complexity	Kompleksitas waktu	Kerumitan masa
+最短路徑：	shortest path:	jalur terpendek:	laluan terpendek:
+本路網只有	This network has only	Jaringan ini hanya punya	Rangkaian ini hanya ada
+樹資料結構	Tree data structure	Struktur data pohon	Struktur data pokok
+次基本操作	basic operations	operasi dasar	operasi asas
+比全修節省	Saved vs. full repair	Hemat vs. perbaikan penuh	Jimat vs. baiki semua
+派出工作：	Dispatched:	Dikirim:	Dihantar:
+派工順序：	Dispatch order:	Urutan kirim:	Urutan hantar:
+演算法優化	Algorithm optimization	Optimasi algoritma	Pengoptimuman algoritma
+物流與圖論	Logistics & Graphs	Logistik & Graf	Logistik & Graf
+瑞穗咖啡園	Ruisui Coffee	Kebun Kopi Ruisui	Ladang Kopi Ruisui
+產地加工組	Farm Team	Tim Kebun	Pasukan Ladang
+碾米廠棧板	Mill Pallet	Palet Gilingan	Palet Kilang
+算式不完整	Incomplete expression	Ekspresi tidak lengkap	Ungkapan tidak lengkap
+算式錯誤：	Expression error:	Kesalahan ekspresi:	Ralat ungkapan:
+節點數 n	Nodes n	Jumlah simpul n	Bilangan nod n
+米咖總公司	RiceCafe HQ	Pusat RiceCafe	HQ RiceCafe
+總重 kg	Total kg	Total kg	Jumlah kg
+老鼠走迷宮	Rat in a maze	Tikus dalam labirin	Tikus dalam pagar sesat
+聯合收割機	Combine	Mesin Panen	Jentuai
+貨箱數 n	Crates n	Jumlah peti n	Bilangan peti n
+資料量 n	Data size n	Ukuran data n	Saiz data n
+贏家樹合併	Winner-tree merge	Gabung pohon pemenang	Gabung pokok pemenang
+走訪據點樹	Traverse site tree	Telusuri pohon lokasi	Jelajah pokok lokasi
+走訪輸出：	Traversal output:	Hasil penelusuran:	Output penjelajahan:
+車站快閃店	Station Pop-up	Pop-up Stasiun	Pop-up Stesen
+載入失敗：	Failed to load:	Gagal memuat:	Gagal memuat:
+輸 run	Lose run	Kalah run	Kalah run
+輸家樹合併	Loser-tree merge	Gabung pohon pecundang	Gabung pokok kalah
+通路＼品項	Channel \ Item	Kanal \ Item	Saluran \ Item
+運算子堆疊	Operator stack	Stack operator	Tindanan operator
+遞迴演算法	Recursion	Algoritma rekursif	Algoritma rekursi
+鍵盤快捷鍵	Keyboard shortcuts	Pintasan keyboard	Pintasan papan kekunci
+門市包裝組	Shop Team	Tim Toko	Pasukan Kedai
+陣列與矩陣	Arrays & Matrices	Array & Matriks	Tatasusunan & Matriks
+預熱烘豆機	Preheat roaster	Panaskan mesin sangrai	Panaskan pemanggang
+，堆積已空	, heap is now empty	, heap kosong	, heap kosong
+，無法刪除	, cannot delete	, tidak bisa dihapus	, tidak boleh dipadam
+) 準備插入	) to insert	) untuk disisipkan	) untuk disisip
+)；目前最少	); current min	); minimum saat ini	); minimum semasa
+[查看分頁]	[open page]	[buka halaman]	[buka halaman]
+kg，總價值	kg, total value	kg, nilai total	kg, jumlah nilai
+① 彙整訂單	① Orders	① Pesanan	① Pesanan
+① 訂單彙整	① Orders	① Pesanan	① Pesanan
+② 加工排程	② Processing	② Pengolahan	② Pemprosesan
+② 據點分析	② Sites	② Lokasi	② Lokasi
+③ 倉庫揀貨	③ Picking	③ Ambil Barang	③ Ambil Barang
+③ 生產排程	③ Scheduling	③ Jadwal	③ Jadual
+④ 倉庫揀貨	④ Picking	④ Ambil Barang	④ Ambil Barang
+④ 分揀建檔	④ Sort & Index	④ Pilah & Indeks	④ Isih & Indeks
+⑤ 分揀合併	⑤ Merge	⑤ Gabung	⑤ Gabung
+⑤ 裝載出貨	⑤ Loading	⑤ Pemuatan	⑤ Pemuatan
+⑥ 商品建檔	⑥ Index	⑥ Indeks	⑥ Indeks
+⑥ 配送路線	⑥ Delivery	⑥ Pengiriman	⑥ Penghantaran
+⑦ 貨車裝載	⑦ Van Loading	⑦ Muat Truk	⑦ Muat Van
+⑧ 配送路線	⑧ Routes	⑧ Rute	⑧ Laluan
+⑨ 修路計畫	⑨ Road Repair	⑨ Perbaikan Jalan	⑨ Baiki Jalan
+中斷道路（共	closed roads (of	jalan terputus (dari	jalan terputus (daripada
+中秋禮盒包裝	Pack Mid-Autumn gift boxes	Kemas kotak hadiah Kue Bulan	Bungkus kotak hadiah Kuih Bulan
+串起全部流程	Run everything	Jalankan semua	Jalankan semua
+元素大小 s	Element size s	Ukuran elemen s	Saiz elemen s
+具成本網路圖	Weighted graph	Graf berbobot	Graf berpemberat
+冠軍 run	Champion run	Juara run	Juara run
+分揀線輸出：	Sorting line output:	Keluaran jalur pilah:	Output barisan isih:
+取最小邊 (	Take smallest edge (	Ambil sisi terkecil (	Ambil sisi terkecil (
+商品批次，共	product batches,	batch produk,	kelompok produk,
+商品編號重複	Duplicate product ID	ID produk duplikat	ID produk berganda
+堆疊內容（共	Stack contents (	Isi stack (	Isi tindanan (
+完全相同 ✔	are identical ✔	identik ✔	sama ✔
+完成！共移動	Done! Total moves:	Selesai! Total pindah:	Selesai! Jumlah alihan:
+完滿二元樹：	Full binary tree:	Pohon biner penuh:	Pokok binari penuh:
+庫存商品總值	Stock value	Nilai stok	Nilai stok
+待排生產工作	Tasks to schedule	Tugas untuk dijadwalkan	Tugas untuk dijadualkan
+恢復所有道路	Reopen all roads	Buka semua jalan	Buka semua jalan
+抵達出口 (	Reached exit (	Tiba di pintu keluar (	Tiba di pintu keluar (
+月產值(萬)	Monthly (×10k)	Nilai bulanan (×10rb)	Nilai bulanan (×10rb)
+條，累計成本	, total cost	, total biaya	, jumlah kos
+次 = 2^	= 2^	= 2^	= 2^
+比父節點 [	Smaller than parent [	Lebih kecil dari induk [	Lebih kecil daripada induk [
+比貪婪法多賺	Extra vs. greedy	Lebih untung vs. greedy	Lebih untung vs. tamak
+生成樹完成！	Spanning tree complete!	Pohon rentang selesai!	Pokok rentang siap!
+稀疏矩陣空間	Sparse matrix storage	Ruang matriks jarang	Ruang matriks jarang
+種品項中只有	items, only	item, hanya	item, hanya
+箱貨都疊在「	crates are stacked on “	peti ditumpuk di “	peti disusun di “
+範例 A~I	Example A~I	Contoh A~I	Contoh A~I
+自動執行全部	Run all	Jalankan semua	Jalankan semua
+花蓮物流中心	Hualien Hub	Hub Hualien	Hab Hualien
+萬元；層序：	×10k NT$; level order:	×10rb NT$; urutan level:	×10rb NT$; urutan aras:
+計算最佳裝載	Optimize load	Hitung muatan terbaik	Kira muatan terbaik
+貨車裝載價值	Van load value	Nilai muatan truk	Nilai muatan van
+起始位址 α	Base address α	Alamat awal α	Alamat asas α
+載入標準流程	Load standard steps	Muat langkah standar	Muat langkah standard
+輸出（後序）	Output (postfix)	Keluaran (postfix)	Output (postfix)
+逐筆插入建堆	Build heap by inserting	Bangun heap dengan sisip	Bina heap dengan sisip
+遞迴到葉節點	Recursed to leaf	Rekursi ke daun	Rekursi ke daun
+重量(kg)	Weight (kg)	Berat (kg)	Berat (kg)
+陣列空間計算	Array space calculation	Perhitungan ruang array	Pengiraan ruang tatasusunan
+陣列逐一掃描	Array linear scan	Pindai array satu per satu	Imbas tatasusunan satu demi satu
+）；查詢編號	); looking up ID	); mencari ID	); mencari ID
+，不保證最佳	, not guaranteed optimal	, tidak dijamin optimal	, tidak dijamin optimum
+，優化方法變	, optimized method grows	, metode optimasi menjadi	, kaedah optimum menjadi
+：s(左)=	: s(left)=	: s(kiri)=	: s(kiri)=
+🖥 簡報模式	🖥 Present mode	🖥 Mode presentasi	🖥 Mod pembentangan
+) 往右移一格	) shifts right by one	) bergeser ke kanan	) beralih ke kanan
+6 組實驗完成	6 experiments done	6 eksperimen selesai	6 eksperimen selesai
+< s(右)=	< s(right)=	< s(kanan)=	< s(kanan)=
+] 的位址 =	] address =	] alamat =	] alamat =
+ms（原/優）	ms (orig/opt)	ms (asli/opt)	ms (asal/opt)
+name 品名	name	name nama	name nama
+push 加入	push	push	push
+zone 據點	zone site	zone lokasi	zone lokasi
+→ 貪婪法少了	→ greedy is short by	→ greedy kurang	→ tamak kurang
+▶ 一鍵自動化	▶ One-click run	▶ Jalankan sekali klik	▶ Jalan satu klik
+⚠ 啟動失敗：	⚠ Startup failed:	⚠ Gagal memulai:	⚠ Gagal bermula:
+一般二維陣列：	Plain 2D array:	Array 2D biasa:	Tatasusunan 2D biasa:
+一鍵自動化流程	One-click Pipeline	Alur Sekali Klik	Aliran Satu Klik
+不能刪除根節點	Cannot delete the root	Akar tidak bisa dihapus	Akar tidak boleh dipadam
+佇列（BFS）	Queue (BFS)	Antrean (BFS)	Baris gilir (BFS)
+依商品編號查詢	Look up by product ID	Cari berdasarkan ID produk	Cari mengikut ID produk
+判斷據點樹結構	Check site tree shape	Periksa bentuk pohon lokasi	Semak bentuk pokok lokasi
+子節點已經存在	child already exists	anak sudah ada	anak sudah wujud
+存取 O(1)	access O(1)	akses O(1)	akses O(1)
+建樹 O(k)	Build O(k)	Bangun O(k)	Bina O(k)
+從一點逐步長大	Grows from one vertex	Tumbuh dari satu simpul	Membesar dari satu bucu
+從佇列取出 (	Dequeue (	Keluarkan dari antrean (	Keluarkan dari baris (
+排序完成：比較	Sorted: comparisons	Selesai urut: perbandingan	Selesai isih: perbandingan
+方向前進到 (	and move to (	lalu maju ke (	lalu maju ke (
+時間複雜度實測	Complexity Lab	Uji Kompleksitas	Ujian Kerumitan
+時間複雜性分析	Time complexity analysis	Analisis kompleksitas waktu	Analisis kerumitan masa
+最小及最大元素	Min & max elements	Elemen min & maks	Elemen min & maks
+檔案格式不正確	Invalid file format	Format berkas salah	Format fail tidak sah
+次搬運（遞迴）	moves (recursion)	pemindahan (rekursi)	alihan (rekursi)
+河內之塔演算法	Tower of Hanoi	Algoritma Menara Hanoi	Algoritma Menara Hanoi
+烘豆機操作堆疊	Roaster operation stack	Stack operasi mesin sangrai	Tindanan operasi pemanggang
+矩陣轉置演算法	Matrix transpose	Algoritma transpos matriks	Algoritma transpos matriks
+筆通路訂單品項	channel order items	item pesanan kanal	item pesanan saluran
+讀不到 py/	Cannot read py/	Tidak bisa membaca py/	Tidak dapat membaca py/
+走訪 O(n)	Traversal O(n)	Penelusuran O(n)	Penjelajahan O(n)
+較大 → 往右	larger → go right	lebih besar → ke kanan	lebih besar → ke kanan
+較小 → 往左	smaller → go left	lebih kecil → ke kiri	lebih kecil → ke kiri
+重新建立兩棵樹	Rebuild both trees	Bangun ulang kedua pohon	Bina semula kedua-dua pokok
+陣列空間表示法	Array memory layout	Representasi ruang array	Perwakilan ruang tatasusunan
+馬來西亞・吉打	Kedah, Malaysia	Kedah, Malaysia	Kedah, Malaysia
+（無遞迴呼叫）	(no recursive calls)	(tidak ada panggilan rekursif)	(tiada panggilan rekursi)
+，鄰居加入佇列	, enqueue neighbors	, tetangga masuk antrean	, jiran masuk baris
+；完全二元樹：	; complete binary tree:	; pohon biner lengkap:	; pokok binari lengkap:
+BFS 廣度優先	BFS breadth-first	BFS melebar	BFS melebar
+BFS 最短路徑	BFS shortest path	BFS jalur terpendek	BFS laluan terpendek
+DFS 深度優先	DFS depth-first	DFS mendalam	DFS mendalam
+bytes（原本	bytes (originally	bytes (semula	bait (asalnya
+union 合併	union	union gabung	union gabung
+value 售價	value price	value harga	value harga
+→ 不成環，加入	→ no cycle, add	→ tidak membentuk siklus, tambahkan	→ tiada kitaran, tambah
+→ 左右子樹交換	→ swap left and right subtrees	→ tukar subpohon kiri dan kanan	→ tukar subpokok kiri dan kanan
+▶ 執行全部實驗	▶ Run all experiments	▶ Jalankan semua eksperimen	▶ Jalankan semua eksperimen
+佇列、背包 DP	Queue, knapsack DP	Antrean, knapsack DP	Baris gilir, knapsack DP
+依序派完全部工作	Dispatch all tasks	Kirim semua tugas	Hantar semua tugas
+儲存商品批次資料	Store product batches	Simpan data batch produk	Simpan data kelompok produk
+兩個序列長度不同	The two sequences differ in length	Panjang kedua urutan berbeda	Panjang kedua-dua jujukan berbeza
+公司據點管理階層	Company site hierarchy	Hierarki lokasi perusahaan	Hierarki lokasi syarikat
+動態規劃最佳解：	DP optimum:	Solusi optimal DP:	Penyelesaian optimum DP:
+合併完成，共輸出	Merge done, output	Gabung selesai, keluaran	Gabung selesai, output
+商品查詢 BST	Product BST	BST Produk	BST Produk
+堆疊結構（回溯）	Stack (backtracking)	Stack (runut balik)	Tindanan (jejak balik)
+完滿及完全二元樹	Full & complete binary trees	Pohon biner penuh & lengkap	Pokok binari penuh & lengkap
+快速轉置完成，共	Fast transpose done:	Transpos cepat selesai:	Transpos pantas selesai:
+插入（進一批貨）	Insert (new batch)	Sisipkan (batch baru)	Sisip (kelompok baharu)
+步，BFS 最短	steps; BFS shortest	langkah; BFS terpendek	langkah; BFS terpendek
+稀疏矩陣、據點樹	Sparse matrix, site tree	Matriks jarang, pohon lokasi	Matriks jarang, pokok lokasi
+萬）→ 列入輔導	×10k) → needs support	×10rb) → perlu dibina	×10rb) → perlu dibantu
+訂購最多的通路：	Largest channel:	Kanal terbesar:	Saluran terbesar:
+這批已經在佇列中	This batch is already queued	Batch ini sudah di antrean	Kelompok ini sudah dalam baris
+道路中斷無法到達	unreachable (road closed)	tidak terjangkau (jalan putus)	tidak dapat dicapai (jalan putus)
+重建 O(n²)	Rebuild O(n²)	Bangun ulang O(n²)	Bina semula O(n²)
+點一下展開/收合	Click to expand/collapse	Klik untuk buka/tutup	Klik untuk buka/tutup
+（搬移次數相同：	(same number of moves:	(jumlah perpindahan sama:	(bilangan alihan sama:
+，把最後一個元素	, move the last element	, pindahkan elemen terakhir	, alih elemen terakhir
+；沿路徑重新比賽	; replay along the path	; tanding ulang sepanjang jalur	; tanding semula sepanjang laluan
+) 直接放到 b[	) goes straight to b[	) langsung ke b[	) terus ke b[
+)，上一格推入堆疊	); previous cell pushed onto stack	); sel sebelumnya di-push ke stack	); sel sebelumnya ditolak ke tindanan
+BFS 找不到路徑	BFS found no path	BFS tidak menemukan jalur	BFS tidak menjumpai laluan
+Heap 優先佇列	Heap priority queue	Antrean prioritas heap	Baris keutamaan heap
+addq 排入佇列	addq enqueue	addq masuk antrean	addq masuk baris
+pop 完成/撤銷	pop done/undo	pop selesai/batal	pop siap/batal
+size 保存天數	size shelf days	size masa simpan	size jangka hayat
+weight 重量	weight	weight berat	weight berat
+③ 正在載入畫面…	③ Loading the interface…	③ Memuat tampilan…	③ Memuatkan paparan…
+▶ 開始一鍵自動化	▶ Start one-click run	▶ Mulai sekali klik	▶ Mula satu klik
+全部 MST 比較	Compare all MSTs	Bandingkan semua MST	Banding semua MST
+分揀合併（選擇樹）	Merge (Selection Tree)	Gabung (Pohon Seleksi)	Gabung (Pokok Pemilihan)
+動態規劃最佳裝載：	DP best load:	Muatan terbaik DP:	Muatan terbaik DP:
+在產銷系統中的用途	Use in this system	Kegunaan dalam sistem	Kegunaan dalam sistem
+多據點商品合併分揀	Merging products from many sites	Gabung produk dari banyak lokasi	Gabung produk dari banyak lokasi
+對應功能與資料結構	Feature & data structure	Fitur & struktur data	Ciri & struktur data
+已在瀏覽器中啟動（	running in your browser (	berjalan di browser (	berjalan dalam pelayar (
+條道路，總修復長度	roads, total repair length	jalan, total panjang perbaikan	jalan, jumlah panjang pembaikan
+為什麼是米和咖啡？	Why rice and coffee?	Kenapa beras dan kopi?	Kenapa beras dan kopi?
+產銷據點與配送路網	Sites & delivery network	Lokasi & jaringan pengiriman	Lokasi & rangkaian penghantaran
+由紀錄重建組織結構	Rebuild structure from records	Bangun ulang struktur dari catatan	Bina semula struktur daripada rekod
+空間 3(t+1)	space 3(t+1)	ruang 3(t+1)	ruang 3(t+1)
+筆訂單，三元組只需	orders; triples need only	pesanan; triple hanya butuh	pesanan; triple hanya perlu
+節點名稱不可重複：	Node names must be unique:	Nama simpul tidak boleh sama:	Nama nod mesti unik:
+老鼠走迷宮、BFS	Maze, BFS	Labirin, BFS	Pagar sesat, BFS
+與較小的子節點 [	Swap with smaller child [	Tukar dengan anak lebih kecil [	Tukar dengan anak lebih kecil [
+轉置結果 b[ ]	Transposed b[ ]	Hasil transpos b[ ]	Hasil transpos b[ ]
+選出未確定中最近的	Pick nearest undecided vertex	Pilih simpul terdekat yang belum pasti	Pilih bucu terdekat yang belum muktamad
+陣列存取 O(1)	Array access O(1)	Akses array O(1)	Akses tatasusunan O(1)
+（查詢路徑已壓縮）	(path compressed)	(jalur dikompresi)	(laluan dimampatkan)
+) 放到陣列尾端 [	) placed at the end [	) ditaruh di akhir array [	) diletak di hujung [
+)：rear 前進到	): rear moves to	): rear maju ke	): rear maju ke
+1. 商品管理與排序	1. Products & Sorting	1. Produk & Pengurutan	1. Produk & Isihan
+8 個方向（課本版）	8 directions (textbook)	8 arah (buku teks)	8 arah (buku teks)
+Inorder 中序	Inorder	Inorder	Inorder
+Min Heap 版	Min Heap version	Versi Min Heap	Versi Min Heap
+deleteq 出貨	deleteq ship	deleteq kirim	deleteq hantar
+kg)，來自 run	kg) from run	kg) dari run	kg) dari run
+peek 查看下一步	peek next step	peek langkah berikut	peek langkah seterusnya
+→ 這組資料兩者相同	→ same result for this data	→ hasil sama untuk data ini	→ hasil sama untuk data ini
+。最壞情況搜尋需比較	. Worst-case search compares	. Pencarian terburuk membandingkan	. Carian terburuk membanding
+一般轉置完成，共檢查	Simple transpose done: checks	Transpos biasa selesai: pemeriksaan	Transpos biasa selesai: semakan
+三元組表示 a[ ]	Triples a[ ]	Triple a[ ]	Triple a[ ]
+中序轉後序 O(n)	Infix→postfix O(n)	Infiks→postfiks O(n)	Infiks→postfiks O(n)
+中序（infix）：	Infix:	Infiks:	Infiks:
+二元樹最小/最大元素	Min/max of binary tree	Min/maks pohon biner	Min/maks pokok binari
+佇列結構（環狀佇列）	Queue (circular)	Antrean (melingkar)	Baris gilir (bulat)
+依原陣列順序逐筆建樹	Build tree in array order	Bangun pohon sesuai urutan array	Bina pokok ikut urutan tatasusunan
+依序 pop 執行：	Pop in order:	Pop berurutan:	Pop mengikut urutan:
+各元件同時選最便宜邊	Each component picks its cheapest edge	Tiap komponen pilih sisi termurah	Setiap komponen pilih sisi termurah
+堆疊回溯 (DFS)	Stack backtracking (DFS)	Runut balik stack (DFS)	Jejak balik tindanan (DFS)
+堆疊回溯找到的路徑：	Stack backtracking path:	Jalur runut balik:	Laluan jejak balik:
+堆疊已空，找不到路徑	Stack is empty, no path	Stack kosong, jalur tidak ada	Tindanan kosong, tiada laluan
+已存在，不可重複插入	already exists, cannot insert again	sudah ada, tidak bisa disisipkan lagi	sudah wujud, tidak boleh disisip lagi
+已恢復成原始產銷資料	Original data restored	Data asli dipulihkan	Data asal dipulihkan
+帶入目前據點樹的序列	Use current site tree	Pakai pohon lokasi saat ini	Guna pokok lokasi semasa
+後序走訪計算總月產值	Postorder sums monthly output:	Postorder menjumlahkan nilai bulanan:	Postorder menjumlahkan nilai bulanan:
+快速轉置成揀貨單後：	Fast transpose to pick list:	Transpos cepat ke daftar ambil:	Transpos pantas ke senarai ambil:
+找產值最高/最低據點	Find highest/lowest site	Cari lokasi tertinggi/terendah	Cari lokasi tertinggi/terendah
+抽象資料型態 ADT	Abstract data type (ADT)	Tipe data abstrak (ADT)	Jenis data abstrak (ADT)
+排序、選擇樹、BST	Sorting, selection tree, BST	Pengurutan, pohon seleksi, BST	Isihan, pokok pemilihan, BST
+插入排序（上架順序）	Insertion sort (shelf order)	Insertion sort (urutan rak)	Isihan sisipan (urutan rak)
+插入排序（比較次數）	Insertion sort (comparisons)	Insertion sort (perbandingan)	Isihan sisipan (perbandingan)
+最佳化配送車裝載價值	Maximize van load value	Maksimalkan nilai muatan	Maksimumkan nilai muatan
+最多節點 2^k−1	Max nodes 2^k−1	Simpul maks 2^k−1	Nod maks 2^k−1
+最大/最小 O(n)	Max/min O(n)	Maks/min O(n)	Maks/min O(n)
+河內塔、樹走訪、合併	Hanoi, traversal, merge	Hanoi, penelusuran, gabung	Hanoi, penjelajahan, gabung
+漸進分析 Big-O	Asymptotic Big-O	Analisis asimtotik Big-O	Analisis asimptot Big-O
+無法到達（道路中斷）	Unreachable (road closed)	Tidak terjangkau (jalan putus)	Tidak dapat dicapai (jalan putus)
+系統流程（點選進入）	Workflow (click to open)	Alur kerja (klik untuk buka)	Aliran kerja (klik untuk buka)
+總移動次數 = 2^	Total moves = 2^	Total pindah = 2^	Jumlah alihan = 2^
+計算記錄大小與總空間	Record size & total space	Ukuran record & total ruang	Saiz rekod & jumlah ruang
+貨車載重（背包問題）	Van capacity (knapsack)	Muatan truk (knapsack)	Muatan van (knapsack)
+資料結構 / 演算法	Data structure / algorithm	Struktur data / algoritma	Struktur data / algoritma
+（注意：結果不一致）	(warning: results differ)	(peringatan: hasil berbeda)	(amaran: hasil berbeza)
+) 出發，入口推入堆疊	); entrance pushed onto stack	); pintu masuk di-push ke stack	); pintu masuk ditolak ke tindanan
+)，再把左右子樹合併：	), then merge its subtrees:	), lalu gabungkan subpohon:	), kemudian gabung subpokok:
+BST（平均比較次數）	BST (avg comparisons)	BST (rata-rata perbandingan)	BST (purata perbandingan)
+Heap 版最短路徑：	Heap version shortest path:	Jalur terpendek versi heap:	Laluan terpendek versi heap:
+Preorder 前序	Preorder	Preorder	Preorder
+全部排入（直到佇列滿）	Enqueued all (until full)	Semua dimasukkan (sampai penuh)	Semua dimasukkan (hingga penuh)
+兩個序列的節點不一致：	Sequences contain different nodes:	Simpul kedua urutan berbeda:	Nod kedua-dua jujukan berbeza:
+刪除所選節點（含子樹）	Delete node (with subtree)	Hapus simpul (dengan subpohon)	Padam nod (dengan subpokok)
+前序中序後序算式表示式	Prefix/infix/postfix expressions	Ekspresi prefiks/infiks/postfiks	Ungkapan prefiks/infiks/postfiks
+前序（prefix）：	Prefix:	Prefiks:	Prefiks:
+堆疊、河內塔、Heap	Stack, Hanoi, Heap	Stack, Hanoi, Heap	Tindanan, Hanoi, Heap
+堆疊回溯 O(m·n)	Stack backtracking O(m·n)	Runut balik O(m·n)	Jejak balik O(m·n)
+堆疊（上方為 top）	Stack (top is at the top)	Stack (atas = top)	Tindanan (atas = top)
+平均 O(log n)	avg O(log n)	rata-rata O(log n)	purata O(log n)
+快速轉置 (Fast)	Fast transpose	Transpos cepat	Transpos pantas
+所有模組共用同一份資料	All modules share one dataset	Semua modul berbagi data	Semua modul berkongsi data
+是葉節點 → 直接刪除	is a leaf → delete directly	daun → langsung dihapus	daun → terus dipadam
+生產排程、兩組工作合併	Scheduling, merging two teams	Penjadwalan, gabung dua tim	Penjadualan, gabung dua pasukan
+產地／加工／倉庫／門市	farm / process / store / shop	kebun / olah / gudang / toko	ladang / proses / stor / kedai
