@@ -229,7 +229,7 @@ nav { padding-bottom: 60px; }
 #lang-sel option { color: #222; }
 #boot #lang-box { display: none; }
 /* 其他語言字比較長：標題單行、按鈕不換行 */
-html header > div:first-child { min-width: 0; flex: 1 1 auto; }
+html header > div:first-of-type { min-width: 0; flex: 1 1 auto; }
 html:not(.lang-zh) header h1 { font-size: 16px; letter-spacing: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 html header .sub { font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 html header .stats { gap: 6px; flex-shrink: 0; }
@@ -237,3 +237,65 @@ html header .stat { font-size: 11px; white-space: nowrap; padding: 2px 7px; }
 html #hdr-tools { flex-shrink: 0; }
 html #hdr-tools button { white-space: nowrap; padding: 4px 7px; font-size: 11.5px; }
 html.lang-zh header h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* =========================================================
+ * 手機版（寬度 ≤ 760px）：側邊選單改成 ☰ 抽屜，內容全寬
+ * ========================================================= */
+#nav-mask { display: none; }
+/* ---------- 電腦版優化 ---------- */
+#menu-btn { background: rgba(255,255,255,.15); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 8px;
+  font-size: 18px; line-height: 1; padding: 6px 9px; cursor: pointer; flex-shrink: 0; margin-right: -4px; }
+#menu-btn:hover { background: rgba(255,255,255,.28); }
+body.nav-mini nav { width: 58px !important; }
+body.nav-mini nav .nav-group { font-size: 0; padding: 6px 0; margin: 4px 12px 0; border-top: 1px solid var(--line); }
+body.nav-mini nav button { font-size: 0 !important; justify-content: center; padding: 9px 0 !important; }
+body.nav-mini nav button .ico { font-size: 18px; width: auto; }
+body.nav-mini nav button .no { display: none; }
+body.nav-mini .api-status { width: 44px; height: 18px; overflow: hidden; white-space: nowrap; font-size: 0; }
+body.nav-mini .api-status::before { content: '🐍'; font-size: 12px; }
+nav button { transition: background .15s; }
+nav::-webkit-scrollbar, main::-webkit-scrollbar { width: 8px; }
+nav::-webkit-scrollbar-thumb, main::-webkit-scrollbar-thumb { background: #d9cfc4; border-radius: 4px; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; }
+table.t th { white-space: nowrap; }
+.card { transition: box-shadow .2s; }
+.card:hover { box-shadow: 0 4px 14px rgba(60,40,20,.08); }
+@media (max-width: 760px) {
+  html, body { overflow-x: clip; }
+  header { height: auto !important; flex-wrap: wrap; gap: 6px 8px; padding: 8px 10px !important; align-items: center; }
+  #menu-btn { font-size: 20px; padding: 6px 10px; margin-right: 0; }
+  header { position: sticky; top: 0; z-index: 120 !important; }
+  body.nav-mini nav { width: 250px !important; }
+  body.nav-mini nav button { font-size: 15px !important; justify-content: flex-start; padding: 10px 16px !important; }
+  body.nav-mini nav .nav-group { font-size: 11px; border: 0; }
+  table.t td, table.t th { white-space: nowrap; }
+  .api-status { display: none !important; }
+  header > div:first-of-type { flex: 1 1 0 !important; min-width: 0; }
+  header h1 { font-size: 15px !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  header .sub { display: none; }
+  #lang-box { margin-left: 0; font-size: 12px; }
+  #lang-sel { max-width: 120px; }
+  header .stats { order: 5; width: 100%; margin-left: 0 !important; overflow-x: auto; justify-content: space-between; }
+  header .stat { flex: 1 0 auto; }
+  #hdr-tools { order: 6; width: 100%; margin-left: 0 !important; overflow-x: auto; padding-bottom: 2px; }
+  #hdr-tools button { flex: 1 0 auto; }
+  #present-btn { display: none; }
+  .layout { display: block; height: auto !important; }
+  nav { position: fixed !important; top: 0; left: 0; bottom: 0; width: 250px !important; max-width: 82vw; z-index: 200;
+    transform: translateX(-105%); transition: transform .22s; box-shadow: 4px 0 18px rgba(0,0,0,.2); padding-top: 10px !important; }
+  body.nav-open nav { transform: none; }
+  body.nav-open #nav-mask { display: block; position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 150; }
+  nav button { font-size: 15px !important; padding: 10px 16px !important; }
+  main { padding: 10px 10px 70px !important; overflow: visible; }
+  main > .page { max-width: 100%; }
+  .card { padding: 10px !important; overflow-x: auto; }
+  .split, .dash-row { grid-template-columns: 1fr !important; }
+  .row > * { min-width: 0; max-width: 100%; }
+  table.t { font-size: 12px; }
+  .viz, .log, pre { max-width: 100%; overflow-x: auto; }
+  .player { position: static !important; }
+  .player .msg { min-width: 100%; order: 10; }
+  .kpi { min-width: 0; flex: 1 1 42%; }
+  .page-head .story { -webkit-line-clamp: 4; }
+  input, select { max-width: 100%; }
+}

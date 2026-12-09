@@ -233,6 +233,12 @@ UI.start = function () {
   const nav = document.getElementById('nav'), main = document.getElementById('main');
   const restored = Store.load();
   const tools = document.getElementById('hdr-tools');
+  /* 手機版：左上角 ☰ 按鈕開關側邊選單（寬螢幕時用 CSS 隱藏） */
+  const hdr = document.querySelector('header');
+  if (hdr && !document.getElementById('menu-btn')) {
+    hdr.insertBefore(UI.h('button', { id: 'menu-btn', title: '選單', on: { click: UI.toggleNav } }, '☰'), hdr.firstChild);
+    document.body.appendChild(UI.h('div', { id: 'nav-mask', on: { click: () => document.body.classList.remove('nav-open') } }));
+  }
   if (tools) tools.appendChild(UI.h('button', { id: 'present-btn', class: 'hl', on: { click: () => UI.togglePresent() } }, '🖥 簡報模式'));
   if (tools) [['匯出資料', UI.exportData], ['匯入資料', UI.importData], ['全部重設', UI.resetData]].forEach(b => tools.appendChild(UI.h('button', { on: { click: b[1] } }, b[0])));
   document.addEventListener('keydown', UI.onKey);
@@ -240,7 +246,7 @@ UI.start = function () {
   UI.pages.forEach((p, k) => {
     p.el = UI.h('section', { class: 'page', id: 'page-' + p.id });
     main.appendChild(p.el);
-    p.navBtn = UI.h('button', { on: { click: () => UI.show(p.id) } }, [UI.h('span', { class: 'ico' }, UI.icons[p.id] || '•'), UI.h('span', { class: 'no' }, k === 0 ? '' : k), p.nav]);
+    p.navBtn = UI.h('button', { title: p.nav, on: { click: () => UI.show(p.id) } }, [UI.h('span', { class: 'ico' }, UI.icons[p.id] || '•'), UI.h('span', { class: 'no' }, k === 0 ? '' : k), p.nav]);
   });
   UI.groups.forEach(g => {
     nav.appendChild(UI.h('div', { class: 'nav-group' }, g[0]));
@@ -251,6 +257,13 @@ UI.start = function () {
   UI.refreshHeader();
   UI.show(location.hash ? location.hash.slice(1) : UI.pages[0].id);
 };
+/* ☰：手機版開關抽屜選單；電腦版把側邊欄縮成只剩圖示（記在瀏覽器） */
+UI.toggleNav = function () {
+  if (window.matchMedia('(max-width: 760px)').matches) { document.body.classList.toggle('nav-open'); return; }
+  const mini = document.body.classList.toggle('nav-mini');
+  try { localStorage.setItem('souvenirNavMini', mini ? '1' : ''); } catch (e) {}
+};
+try { if (localStorage.getItem('souvenirNavMini')) document.body.classList.add('nav-mini'); } catch (e) {}
 UI.show = function (id) {
   const p = UI.pages.find(x => x.id === id) || UI.pages[0];
   UI.pages.forEach(x => { x.el.classList.remove('active'); x.navBtn.classList.remove('active'); });
@@ -259,6 +272,7 @@ UI.show = function (id) {
   if (!p.built) { p.el.appendChild(UI.pageHead(p)); p.build(p.el); p.built = true; p.stale = false; }
   else if (p.stale && p.refresh) { p.refresh(); p.stale = false; }
   UI.current = p.id;
+  document.body.classList.remove('nav-open');   // 手機版：選完分頁就收起選單
   history.replaceState(null, '', '#' + p.id);
   document.getElementById('main').scrollTop = 0;
 };
