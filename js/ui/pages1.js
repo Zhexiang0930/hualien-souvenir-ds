@@ -48,7 +48,7 @@ UI.register({
         UI.h('div', { class: 'box' }, [UI.h('b', {}, '🐍 Pyodide + bridge.py'), UI.h('span', {}, 'Pyodide 是編譯成 WebAssembly 的 Python，讓 Python 直接在瀏覽器執行；bridge.py 接收前端的呼叫。')]),
         UI.h('div', { class: 'mid' }, [UI.h('i', {}, '→'), '呼叫']),
         UI.h('div', { class: 'box' }, [UI.h('b', {}, '📚 ds 套件（Python 手寫）'), UI.h('span', {}, 'structures、sorting、matrix、recursion、trees、selection、knapsack、graph、benchmark；共用資料在 data.py。')])]),
-      UI.h('p', { class: 'note' }, '整個系統是靜態網站，放在 GitHub Pages 就能用網址打開，不需要安裝。左下角會顯示最近一次呼叫的 Python 函式與計算時間。')]));
+      UI.h('p', { class: 'note' }, '整個系統是靜態網站，放在 GitHub Pages 就能用網址打開，不需要安裝。右下角會顯示最近一次呼叫的 Python 函式與計算時間。')]));
 
     /* 問題 → 解法，旁邊放配送路網小地圖 */
     this.mapSvg = UI.s('svg', { viewBox: '20 30 720 470', class: 'minimap' });

@@ -5,7 +5,7 @@
  *   new DS.Stack(...)  → Python bridge.handle('/api/new')     之後每個方法呼叫都送到 '/api/method'
  *   ShopData           → Python bridge.handle('/api/data')    共用資料放在 data.py
  * Python 由 Pyodide 在瀏覽器裡執行（boot.js 負責載入），所以不需要安裝、也不需要伺服器。
- * 每次呼叫都會更新左下角的「🐍 Python」狀態，報告時可以指給老師看。
+ * 每次呼叫都會更新右下角的「🐍 Python」狀態，報告時可以指給老師看。
  * ========================================================= */
 const API = (function () {
   const INF = '__INF__';
