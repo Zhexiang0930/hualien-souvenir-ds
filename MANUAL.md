@@ -1,6 +1,6 @@
 # 花蓮米與咖啡伴手禮產銷自動化系統：完整說明與使用手冊
 
-更新日期：2026-12-10　｜　線上版：<https://zhexiang0930.github.io/hualien-souvenir-ds/>
+更新日期：2026-12-10　｜　線上版：<https://zhexiang0930.github.io/hualien-souvenir-ds/>　｜　圖文使用手冊（四種語言）：<https://zhexiang0930.github.io/hualien-souvenir-ds/guide/>
 
 這套系統把「花蓮稻米與咖啡從產地做成伴手禮、送到門市」的整條流程，拆成 13 個分頁，每頁用一種（或一組）資料結構解決一個實際問題。所有資料結構和演算法都是我們用 Python 手寫的，透過 Pyodide 直接在瀏覽器裡執行，畫面則是 HTML／JavaScript。
 

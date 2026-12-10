@@ -240,7 +240,7 @@ UI.start = function () {
     document.body.appendChild(UI.h('div', { id: 'nav-mask', on: { click: () => document.body.classList.remove('nav-open') } }));
   }
   if (tools) tools.appendChild(UI.h('button', { id: 'present-btn', class: 'hl', on: { click: () => UI.togglePresent() } }, '🖥 簡報模式'));
-  if (tools) [['匯出資料', UI.exportData], ['匯入資料', UI.importData], ['全部重設', UI.resetData]].forEach(b => tools.appendChild(UI.h('button', { on: { click: b[1] } }, b[0])));
+  if (tools) [['📖 使用手冊', () => window.open('guide/', '_blank')], ['匯出資料', UI.exportData], ['匯入資料', UI.importData], ['全部重設', UI.resetData]].forEach(b => tools.appendChild(UI.h('button', { on: { click: b[1] } }, b[0])));
   document.addEventListener('keydown', UI.onKey);
   if (restored) setTimeout(() => UI.toast('已載入上次的產銷資料（可按「全部重設」恢復原始資料）'), 300);
   UI.pages.forEach((p, k) => {
