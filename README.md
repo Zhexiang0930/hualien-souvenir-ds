@@ -5,6 +5,7 @@
 直接在瀏覽器裡執行我們手寫的 Python 資料結構與演算法，所以可以放在 GitHub Pages，用一個網址就打開。
 
 > 📖 **使用手冊網頁（四種語言、有截圖、支援手機）：https://zhexiang0930.github.io/hualien-souvenir-ds/guide/**　｜　系統右上角「📖 使用手冊」也能打開
+> 🎞️ **期末報告簡報（網頁版，方向鍵換頁）：https://zhexiang0930.github.io/hualien-souvenir-ds/slides/**　｜　PowerPoint（含講稿備忘）：[slides/米與咖啡期末報告.pptx](slides/米與咖啡期末報告.pptx)
 > 📄 文字版：[MANUAL.md](MANUAL.md)（每個分頁的產業問題、資料結構、時間複雜度、操作步驟，以及報告建議與常見問題）
 
 ## 功能亮點
@@ -33,6 +34,7 @@ index.html ─ js/boot.js ─ ① 載入 Pyodide（vendor/pyodide/）
 | `js/i18n.js`、`js/i18n-data.js` | 多語言：右上角可切換 繁體中文 / English / Bahasa Indonesia / Bahasa Melayu（選擇會記在瀏覽器） |
 | `i18n/*.tsv` | 翻譯表（中文 ⇥ 英文 ⇥ 印尼文 ⇥ 馬來文）；改完執行 `python i18n/build.py js/i18n-data.js` 重新產生字典 |
 | `guide/` | 使用手冊網頁：`index.html`、`guide.js`、`guide.css`、`content.js`（四語內容）、`img/`（各分頁截圖，四種語言） |
+| `slides/` | 期末報告簡報：`index.html`（網頁版，21 頁）、`fonts/`、`img/`，以及 PowerPoint 檔 |
 | `vendor/pyodide/` | Pyodide 314.0.8（MPL-2.0 授權），放在專案裡就不依賴外部 CDN |
 
 ## 放上 GitHub Pages（第一次約 5 分鐘）
